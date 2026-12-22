@@ -1,0 +1,1209 @@
+{
+ "rule": "Correct = the response does the requested task and contains no wrong facts or numbers. Any valid answer counts for open tasks (rhymes, synonyms, antonyms, example sentences). Inventing details not in the input, or only repeating the prompt, counts as incorrect.",
+ "labels": [
+  {
+   "idx": 0,
+   "model": "base",
+   "response": "Name the capital city of Italy.",
+   "correct": 0
+  },
+  {
+   "idx": 0,
+   "model": "A_small_full",
+   "response": "The capital of Italy is Rome.",
+   "correct": 1
+  },
+  {
+   "idx": 0,
+   "model": "B_medium_lora",
+   "response": "The capital of Italy is Rome.",
+   "correct": 1
+  },
+  {
+   "idx": 1,
+   "model": "base",
+   "response": "",
+   "correct": 0
+  },
+  {
+   "idx": 1,
+   "model": "A_small_full",
+   "response": "9 times 6 equals 2.",
+   "correct": 0
+  },
+  {
+   "idx": 1,
+   "model": "B_medium_lora",
+   "response": "9 times 6 equals 144.",
+   "correct": 0
+  },
+  {
+   "idx": 2,
+   "model": "base",
+   "response": "",
+   "correct": 0
+  },
+  {
+   "idx": 2,
+   "model": "A_small_full",
+   "response": "The language is known for its simple syntax.",
+   "correct": 0,
+   "note": "Does not name the language (Python) -> incorrect."
+  },
+  {
+   "idx": 2,
+   "model": "B_medium_lora",
+   "response": "The Python language is known for its simple syntax.",
+   "correct": 1
+  },
+  {
+   "idx": 3,
+   "model": "base",
+   "response": "Write a response that appropriately completes the request.",
+   "correct": 0
+  },
+  {
+   "idx": 3,
+   "model": "A_small_full",
+   "response": "An antonym of 'oxygen' is 'oxidation'.",
+   "correct": 0
+  },
+  {
+   "idx": 3,
+   "model": "B_medium_lora",
+   "response": "Oxygen is the amount of oxygen that a person can absorb from the air.",
+   "correct": 0
+  },
+  {
+   "idx": 4,
+   "model": "base",
+   "response": "Convert 0.25 kilograms to grams.",
+   "correct": 0
+  },
+  {
+   "idx": 4,
+   "model": "A_small_full",
+   "response": "0.25 kilograms is 0.5 kilograms.",
+   "correct": 0
+  },
+  {
+   "idx": 4,
+   "model": "B_medium_lora",
+   "response": "0.25 kilograms is 2000 grams.",
+   "correct": 0
+  },
+  {
+   "idx": 5,
+   "model": "base",
+   "response": "Write a response that appropriately completes the request.",
+   "correct": 0
+  },
+  {
+   "idx": 5,
+   "model": "A_small_full",
+   "response": "The past tense of 'begin' is 'begin'.",
+   "correct": 0
+  },
+  {
+   "idx": 5,
+   "model": "B_medium_lora",
+   "response": "The past tense of 'begin' is 'beginned'.",
+   "correct": 0
+  },
+  {
+   "idx": 6,
+   "model": "base",
+   "response": "Person:",
+   "correct": 0
+  },
+  {
+   "idx": 6,
+   "model": "A_small_full",
+   "response": "The plural form of 'person' is 'perform'.",
+   "correct": 0
+  },
+  {
+   "idx": 6,
+   "model": "B_medium_lora",
+   "response": "The plural form of 'person' is 'persons'.",
+   "correct": 1,
+   "note": "'persons' is a valid (formal) plural of 'person' -> correct, although the reference says 'people'."
+  },
+  {
+   "idx": 7,
+   "model": "base",
+   "response": "The jury reached a verdict.",
+   "correct": 0
+  },
+  {
+   "idx": 7,
+   "model": "A_small_full",
+   "response": "The verdict was reached by a unanimous jury.",
+   "correct": 0,
+   "note": "Passive voice is right, but 'unanimous' is an invented detail -> incorrect."
+  },
+  {
+   "idx": 7,
+   "model": "B_medium_lora",
+   "response": "The jury returned a verdict for the defendant.",
+   "correct": 0
+  },
+  {
+   "idx": 8,
+   "model": "base",
+   "response": "",
+   "correct": 0
+  },
+  {
+   "idx": 8,
+   "model": "A_small_full",
+   "response": "The capital of Finland is Helsinki.",
+   "correct": 1
+  },
+  {
+   "idx": 8,
+   "model": "B_medium_lora",
+   "response": "The capital of Finland is Helsinki.",
+   "correct": 1
+  },
+  {
+   "idx": 9,
+   "model": "base",
+   "response": "The storm destroyed the bridge.",
+   "correct": 0
+  },
+  {
+   "idx": 9,
+   "model": "A_small_full",
+   "response": "The bridge was destroyed by the storm.",
+   "correct": 1
+  },
+  {
+   "idx": 9,
+   "model": "B_medium_lora",
+   "response": "The bridge was destroyed by the storm.",
+   "correct": 1
+  },
+  {
+   "idx": 10,
+   "model": "base",
+   "response": "Tomatoes are usually red when ripe.",
+   "correct": 0
+  },
+  {
+   "idx": 10,
+   "model": "A_small_full",
+   "response": "The sentiment is neutral.",
+   "correct": 1
+  },
+  {
+   "idx": 10,
+   "model": "B_medium_lora",
+   "response": "The sentiment is positive.",
+   "correct": 0
+  },
+  {
+   "idx": 11,
+   "model": "base",
+   "response": "",
+   "correct": 0
+  },
+  {
+   "idx": 11,
+   "model": "A_small_full",
+   "response": "The capital of France is Paris.",
+   "correct": 1
+  },
+  {
+   "idx": 11,
+   "model": "B_medium_lora",
+   "response": "The capital of France is Paris.",
+   "correct": 1
+  },
+  {
+   "idx": 12,
+   "model": "base",
+   "response": "The answer is 75 centimeters.",
+   "correct": 0
+  },
+  {
+   "idx": 12,
+   "model": "A_small_full",
+   "response": "75 centimeters is 5 meters.",
+   "correct": 0
+  },
+  {
+   "idx": 12,
+   "model": "B_medium_lora",
+   "response": "75 centimeters is 1.5 miles.",
+   "correct": 0
+  },
+  {
+   "idx": 13,
+   "model": "base",
+   "response": "",
+   "correct": 0
+  },
+  {
+   "idx": 13,
+   "model": "A_small_full",
+   "response": "A rainbow is a group of three or more colors that form a complete system.",
+   "correct": 0
+  },
+  {
+   "idx": 13,
+   "model": "B_medium_lora",
+   "response": "A rainbow contains many colors.",
+   "correct": 0
+  },
+  {
+   "idx": 14,
+   "model": "base",
+   "response": "Maria: I'm sorry.",
+   "correct": 0
+  },
+  {
+   "idx": 14,
+   "model": "A_small_full",
+   "response": "A chocolate cake was baked by Maria.",
+   "correct": 1
+  },
+  {
+   "idx": 14,
+   "model": "B_medium_lora",
+   "response": "Maria baked a chocolate cake.",
+   "correct": 0
+  },
+  {
+   "idx": 15,
+   "model": "base",
+   "response": "",
+   "correct": 0
+  },
+  {
+   "idx": 15,
+   "model": "A_small_full",
+   "response": "A word that rhymes with 'light'.",
+   "correct": 0
+  },
+  {
+   "idx": 15,
+   "model": "B_medium_lora",
+   "response": "A word that rhymes with 'light' is 'rain'.",
+   "correct": 0
+  },
+  {
+   "idx": 16,
+   "model": "base",
+   "response": "Yes.",
+   "correct": 0
+  },
+  {
+   "idx": 16,
+   "model": "A_small_full",
+   "response": "The meeting starts at ten.",
+   "correct": 0
+  },
+  {
+   "idx": 16,
+   "model": "B_medium_lora",
+   "response": "Is the meeting starting at ten?",
+   "correct": 1
+  },
+  {
+   "idx": 17,
+   "model": "base",
+   "response": "The projector is on.",
+   "correct": 0
+  },
+  {
+   "idx": 17,
+   "model": "A_small_full",
+   "response": "The sentiment is neutral.",
+   "correct": 1
+  },
+  {
+   "idx": 17,
+   "model": "B_medium_lora",
+   "response": "The sentiment is positive.",
+   "correct": 0
+  },
+  {
+   "idx": 18,
+   "model": "base",
+   "response": "",
+   "correct": 0
+  },
+  {
+   "idx": 18,
+   "model": "A_small_full",
+   "response": "An ant is a mammal.",
+   "correct": 0
+  },
+  {
+   "idx": 18,
+   "model": "B_medium_lora",
+   "response": "Ant is an antonym of 'ant'.",
+   "correct": 0
+  },
+  {
+   "idx": 19,
+   "model": "base",
+   "response": "A caterpillar turns into a butterfly.",
+   "correct": 0
+  },
+  {
+   "idx": 19,
+   "model": "A_small_full",
+   "response": "A caterpillar turns into a butterfly by turning into a butterfly.",
+   "correct": 0
+  },
+  {
+   "idx": 19,
+   "model": "B_medium_lora",
+   "response": "A caterpillar turns into a butterfly called a butterfly.",
+   "correct": 0
+  },
+  {
+   "idx": 20,
+   "model": "base",
+   "response": "Give a short definition of empathy.",
+   "correct": 0
+  },
+  {
+   "idx": 20,
+   "model": "A_small_full",
+   "response": "A friend is angry at her for not saying the correct word.",
+   "correct": 0
+  },
+  {
+   "idx": 20,
+   "model": "B_medium_lora",
+   "response": "Empathy is the sentiment that another person has a genuine concern or concern for you.",
+   "correct": 0
+  },
+  {
+   "idx": 21,
+   "model": "base",
+   "response": "",
+   "correct": 0
+  },
+  {
+   "idx": 21,
+   "model": "A_small_full",
+   "response": "A word that rhymes with 'cake' is 'cake'.",
+   "correct": 0
+  },
+  {
+   "idx": 21,
+   "model": "B_medium_lora",
+   "response": "A word that rhymes with 'cake' is 'cake'.",
+   "correct": 0
+  },
+  {
+   "idx": 22,
+   "model": "base",
+   "response": "Cheap",
+   "correct": 0
+  },
+  {
+   "idx": 22,
+   "model": "A_small_full",
+   "response": "An antonym of 'cheap' is 'easy'.",
+   "correct": 0
+  },
+  {
+   "idx": 22,
+   "model": "B_medium_lora",
+   "response": "An antonym of 'cheap' is 'excellent'.",
+   "correct": 0
+  },
+  {
+   "idx": 23,
+   "model": "base",
+   "response": "Convert 90 minutes to hours.",
+   "correct": 0
+  },
+  {
+   "idx": 23,
+   "model": "A_small_full",
+   "response": "90 minutes is 2 hours.",
+   "correct": 0
+  },
+  {
+   "idx": 23,
+   "model": "B_medium_lora",
+   "response": "90 minutes is 120 hours.",
+   "correct": 0
+  },
+  {
+   "idx": 24,
+   "model": "base",
+   "response": "",
+   "correct": 0
+  },
+  {
+   "idx": 24,
+   "model": "A_small_full",
+   "response": "The plural form of 'knife' is 'knives'.",
+   "correct": 1
+  },
+  {
+   "idx": 24,
+   "model": "B_medium_lora",
+   "response": "The plural form of 'knife' is 'kis'.",
+   "correct": 0
+  },
+  {
+   "idx": 25,
+   "model": "base",
+   "response": "I have a question.",
+   "correct": 0
+  },
+  {
+   "idx": 25,
+   "model": "A_small_full",
+   "response": "The store closes at nine.",
+   "correct": 0
+  },
+  {
+   "idx": 25,
+   "model": "B_medium_lora",
+   "response": "Will the store close at nine at the end of the day?",
+   "correct": 0,
+   "note": "A question, but it adds the invented phrase 'at the end of the day' -> incorrect."
+  },
+  {
+   "idx": 26,
+   "model": "base",
+   "response": "Write a response that appropriately completes the request.",
+   "correct": 0
+  },
+  {
+   "idx": 26,
+   "model": "A_small_full",
+   "response": "An antonym of 'question' is 'present'.",
+   "correct": 0
+  },
+  {
+   "idx": 26,
+   "model": "B_medium_lora",
+   "response": "An antonym of 'question' is 'answer'.",
+   "correct": 1
+  },
+  {
+   "idx": 27,
+   "model": "base",
+   "response": "",
+   "correct": 0
+  },
+  {
+   "idx": 27,
+   "model": "A_small_full",
+   "response": "The chemical formula for water is Fe.",
+   "correct": 0
+  },
+  {
+   "idx": 27,
+   "model": "B_medium_lora",
+   "response": "The chemical formula for water is H2O.",
+   "correct": 1
+  },
+  {
+   "idx": 28,
+   "model": "base",
+   "response": "",
+   "correct": 0
+  },
+  {
+   "idx": 28,
+   "model": "A_small_full",
+   "response": "The chemical symbol for sodium is Na.",
+   "correct": 1
+  },
+  {
+   "idx": 28,
+   "model": "B_medium_lora",
+   "response": "The chemical symbol for sodium is Na.",
+   "correct": 1
+  },
+  {
+   "idx": 29,
+   "model": "base",
+   "response": "I am agree with you.",
+   "correct": 0
+  },
+  {
+   "idx": 29,
+   "model": "A_small_full",
+   "response": "I am not an antonymic grammatical error.",
+   "correct": 0
+  },
+  {
+   "idx": 29,
+   "model": "B_medium_lora",
+   "response": "I am agree with you.",
+   "correct": 0
+  },
+  {
+   "idx": 30,
+   "model": "base",
+   "response": "",
+   "correct": 0
+  },
+  {
+   "idx": 30,
+   "model": "A_small_full",
+   "response": "The King of the Jungle is the largest mammal known to man.",
+   "correct": 0
+  },
+  {
+   "idx": 30,
+   "model": "B_medium_lora",
+   "response": "The King of the Jungle is known as the Jungle Bear.",
+   "correct": 0
+  },
+  {
+   "idx": 31,
+   "model": "base",
+   "response": "The response is a list of cards.",
+   "correct": 0
+  },
+  {
+   "idx": 31,
+   "model": "A_small_full",
+   "response": "There are 2 boxes with 9 cards in total.",
+   "correct": 0
+  },
+  {
+   "idx": 31,
+   "model": "B_medium_lora",
+   "response": "There are 52 cards in total.",
+   "correct": 0
+  },
+  {
+   "idx": 32,
+   "model": "base",
+   "response": "",
+   "correct": 0
+  },
+  {
+   "idx": 32,
+   "model": "A_small_full",
+   "response": "The ocean is the largest ocean in the world.",
+   "correct": 1,
+   "note": "Odd but grammatical sentence that uses 'ocean' -> correct."
+  },
+  {
+   "idx": 32,
+   "model": "B_medium_lora",
+   "response": "The ocean is the ocean.'",
+   "correct": 0,
+   "note": "Degenerate 'X is X' sentence with a stray quote -> incorrect."
+  },
+  {
+   "idx": 33,
+   "model": "base",
+   "response": "The synonym is 'scared'.",
+   "correct": 0
+  },
+  {
+   "idx": 33,
+   "model": "A_small_full",
+   "response": "A synonym for 'sick' is 'sick'.",
+   "correct": 0
+  },
+  {
+   "idx": 33,
+   "model": "B_medium_lora",
+   "response": "A synonym for 'sad' is 'cautious'.",
+   "correct": 0
+  },
+  {
+   "idx": 34,
+   "model": "base",
+   "response": "The 'evaporation' of a response is the process of removing the data from the response.",
+   "correct": 0
+  },
+  {
+   "idx": 34,
+   "model": "A_small_full",
+   "response": "A chemical process removes carbon dioxide from the atmosphere.",
+   "correct": 0
+  },
+  {
+   "idx": 34,
+   "model": "B_medium_lora",
+   "response": "Evasor is the process by which water evaporates from a body of water.",
+   "correct": 0
+  },
+  {
+   "idx": 35,
+   "model": "base",
+   "response": "The following text is the result of the pollination process.",
+   "correct": 0
+  },
+  {
+   "idx": 35,
+   "model": "A_small_full",
+   "response": "Bees pollinate many of the crops that humans eat. Without them, foods such as apples, almonds and blueberries would become much harder to grow.",
+   "correct": 0
+  },
+  {
+   "idx": 35,
+   "model": "B_medium_lora",
+   "response": "Bees pollinate many crops, but without them apples, almonds and blueberries would become much harder to grow.",
+   "correct": 1
+  },
+  {
+   "idx": 36,
+   "model": "base",
+   "response": "The simple past form of 'eat' is a simple form.",
+   "correct": 0
+  },
+  {
+   "idx": 36,
+   "model": "A_small_full",
+   "response": "The past tense of 'eat' is 'eaten'.",
+   "correct": 0,
+   "note": "'eaten' is the past participle, not the simple past -> incorrect."
+  },
+  {
+   "idx": 36,
+   "model": "B_medium_lora",
+   "response": "The past tense of 'eat' is 'eaten'.",
+   "correct": 0,
+   "note": "'eaten' is the past participle, not the simple past -> incorrect."
+  },
+  {
+   "idx": 37,
+   "model": "base",
+   "response": "",
+   "correct": 0
+  },
+  {
+   "idx": 37,
+   "model": "A_small_full",
+   "response": "An antonym of 'courageous' is 'courageous'.",
+   "correct": 0
+  },
+  {
+   "idx": 37,
+   "model": "B_medium_lora",
+   "response": "An antonym of 'calm' is 'excited'.",
+   "correct": 1,
+   "note": "'excited' is a reasonable antonym of 'calm' -> correct."
+  },
+  {
+   "idx": 38,
+   "model": "base",
+   "response": "Convert 1.5 kilograms to grams.",
+   "correct": 0
+  },
+  {
+   "idx": 38,
+   "model": "A_small_full",
+   "response": "1.5 kilograms is 1.5 kilograms.",
+   "correct": 0
+  },
+  {
+   "idx": 38,
+   "model": "B_medium_lora",
+   "response": "1.5 kilograms is 2000 grams.",
+   "correct": 0
+  },
+  {
+   "idx": 39,
+   "model": "base",
+   "response": "The rhyme is:\n\nStar",
+   "correct": 0
+  },
+  {
+   "idx": 39,
+   "model": "A_small_full",
+   "response": "A word that rhymes with 'star' is 'sun'.",
+   "correct": 0
+  },
+  {
+   "idx": 39,
+   "model": "B_medium_lora",
+   "response": "A word that rhymes with 'sky' is 'skylark'.",
+   "correct": 0
+  },
+  {
+   "idx": 40,
+   "model": "base",
+   "response": "3 grams",
+   "correct": 0
+  },
+  {
+   "idx": 40,
+   "model": "A_small_full",
+   "response": "3 kilograms is 10000 grams.",
+   "correct": 0
+  },
+  {
+   "idx": 40,
+   "model": "B_medium_lora",
+   "response": "3 kilograms is 10000 grams.",
+   "correct": 0
+  },
+  {
+   "idx": 41,
+   "model": "base",
+   "response": "The speed of light is approximately 186,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000",
+   "correct": 0
+  },
+  {
+   "idx": 41,
+   "model": "A_small_full",
+   "response": "The speed of light is approximately 0.5 kilometers per second.",
+   "correct": 0
+  },
+  {
+   "idx": 41,
+   "model": "B_medium_lora",
+   "response": "The speed of light is approximately 186,000 miles per hour.",
+   "correct": 0,
+   "note": "186,000 miles per SECOND is right; per hour is wrong -> incorrect."
+  },
+  {
+   "idx": 42,
+   "model": "base",
+   "response": "parrot",
+   "correct": 0
+  },
+  {
+   "idx": 42,
+   "model": "A_small_full",
+   "response": "Parrot is a bird.",
+   "correct": 1
+  },
+  {
+   "idx": 42,
+   "model": "B_medium_lora",
+   "response": "A bird is a bird.",
+   "correct": 0
+  },
+  {
+   "idx": 43,
+   "model": "base",
+   "response": "The bank has been contacted and is working to resolve the issue.",
+   "correct": 0
+  },
+  {
+   "idx": 43,
+   "model": "A_small_full",
+   "response": "The app was unavailable for three hours on Sunday.",
+   "correct": 1,
+   "note": "Leaves out 'now working', but is a correct one-sentence summary -> correct."
+  },
+  {
+   "idx": 43,
+   "model": "B_medium_lora",
+   "response": "The sentiment is that the app was unavailable for three hours on Sunday.",
+   "correct": 1,
+   "note": "Strange 'The sentiment is that' prefix, but the content is a correct summary -> correct."
+  },
+  {
+   "idx": 44,
+   "model": "base",
+   "response": "The verb 'swim' is now 'swim'.",
+   "correct": 0
+  },
+  {
+   "idx": 44,
+   "model": "A_small_full",
+   "response": "The past tense of 'swim' is 'snow'.",
+   "correct": 0
+  },
+  {
+   "idx": 44,
+   "model": "B_medium_lora",
+   "response": "The past tense of 'swim' is 'swimed'.",
+   "correct": 0
+  },
+  {
+   "idx": 45,
+   "model": "base",
+   "response": "Sam shares 20 books equally among 4 friends. How many books does each friend get?",
+   "correct": 0
+  },
+  {
+   "idx": 45,
+   "model": "A_small_full",
+   "response": "Each friend gets 2 books.",
+   "correct": 0
+  },
+  {
+   "idx": 45,
+   "model": "B_medium_lora",
+   "response": "Each friend gets 4 books.",
+   "correct": 0
+  },
+  {
+   "idx": 46,
+   "model": "base",
+   "response": "",
+   "correct": 0
+  },
+  {
+   "idx": 46,
+   "model": "A_small_full",
+   "response": "The closest star is the Sun.",
+   "correct": 1
+  },
+  {
+   "idx": 46,
+   "model": "B_medium_lora",
+   "response": "The Sun is the closest star to Earth.",
+   "correct": 1
+  },
+  {
+   "idx": 47,
+   "model": "base",
+   "response": "They could hear the music.",
+   "correct": 0
+  },
+  {
+   "idx": 47,
+   "model": "A_small_full",
+   "response": "Could hear the music.",
+   "correct": 0
+  },
+  {
+   "idx": 47,
+   "model": "B_medium_lora",
+   "response": "Could hear music when they turned on the television.",
+   "correct": 0
+  },
+  {
+   "idx": 48,
+   "model": "base",
+   "response": "The patient is a patient.",
+   "correct": 0
+  },
+  {
+   "idx": 48,
+   "model": "A_small_full",
+   "response": "The patient was admitted to the hospital with minor injuries.",
+   "correct": 1,
+   "note": "Uses 'patient' as a noun; still a valid sentence -> correct."
+  },
+  {
+   "idx": 48,
+   "model": "B_medium_lora",
+   "response": "I am a patient.",
+   "correct": 1
+  },
+  {
+   "idx": 49,
+   "model": "base",
+   "response": "The synonym for 'choose' is 'choose' .",
+   "correct": 0
+  },
+  {
+   "idx": 49,
+   "model": "A_small_full",
+   "response": "A synonym for 'choose' is 'choose'.",
+   "correct": 0
+  },
+  {
+   "idx": 49,
+   "model": "B_medium_lora",
+   "response": "A synonym for 'choose' is 'purchase'.",
+   "correct": 0
+  },
+  {
+   "idx": 50,
+   "model": "base",
+   "response": "Write a response that appropriately completes the request.",
+   "correct": 0
+  },
+  {
+   "idx": 50,
+   "model": "A_small_full",
+   "response": "A continent is a large, open, and open ocean.",
+   "correct": 0
+  },
+  {
+   "idx": 50,
+   "model": "B_medium_lora",
+   "response": "The 'continent' of Australia is the 'Australia'.",
+   "correct": 0
+  },
+  {
+   "idx": 51,
+   "model": "base",
+   "response": "Karim: 28 cookies left.",
+   "correct": 0
+  },
+  {
+   "idx": 51,
+   "model": "A_small_full",
+   "response": "There are 27 cookies left.",
+   "correct": 0
+  },
+  {
+   "idx": 51,
+   "model": "B_medium_lora",
+   "response": "Karim has 0 cookies left.",
+   "correct": 0
+  },
+  {
+   "idx": 52,
+   "model": "base",
+   "response": "A",
+   "correct": 0
+  },
+  {
+   "idx": 52,
+   "model": "A_small_full",
+   "response": "An antonym of 'apple'.",
+   "correct": 0
+  },
+  {
+   "idx": 52,
+   "model": "B_medium_lora",
+   "response": "Apple is a fruit.",
+   "correct": 1
+  },
+  {
+   "idx": 53,
+   "model": "base",
+   "response": "The synonym for 'smart' is 'smart'.",
+   "correct": 0
+  },
+  {
+   "idx": 53,
+   "model": "A_small_full",
+   "response": "A synonym for 'smart' is 'brave'.",
+   "correct": 0
+  },
+  {
+   "idx": 53,
+   "model": "B_medium_lora",
+   "response": "A synonym for 'smart' is 'rapid'.",
+   "correct": 0
+  },
+  {
+   "idx": 54,
+   "model": "base",
+   "response": "Omar has 18 stickers and buys 5 more. How many stickers does Omar have now?",
+   "correct": 0
+  },
+  {
+   "idx": 54,
+   "model": "A_small_full",
+   "response": "Omar has 18 stickers now.",
+   "correct": 0
+  },
+  {
+   "idx": 54,
+   "model": "B_medium_lora",
+   "response": "Omar has 27 stickers now.",
+   "correct": 0
+  },
+  {
+   "idx": 55,
+   "model": "base",
+   "response": "The cat is black.",
+   "correct": 0
+  },
+  {
+   "idx": 55,
+   "model": "A_small_full",
+   "response": "La cielo está fría.",
+   "correct": 0
+  },
+  {
+   "idx": 55,
+   "model": "B_medium_lora",
+   "response": "El cielo es black.",
+   "correct": 0
+  },
+  {
+   "idx": 56,
+   "model": "base",
+   "response": "",
+   "correct": 0
+  },
+  {
+   "idx": 56,
+   "model": "A_small_full",
+   "response": "The meaning of 'mammal' is 'molecule'.",
+   "correct": 0
+  },
+  {
+   "idx": 56,
+   "model": "B_medium_lora",
+   "response": "A mammal is a mammal that lives in or is raised by humans.",
+   "correct": 0
+  },
+  {
+   "idx": 57,
+   "model": "base",
+   "response": "The bus comes every fifteen minutes.",
+   "correct": 0
+  },
+  {
+   "idx": 57,
+   "model": "A_small_full",
+   "response": "The sentiment is neutral.",
+   "correct": 1
+  },
+  {
+   "idx": 57,
+   "model": "B_medium_lora",
+   "response": "The sentiment is positive.",
+   "correct": 0
+  },
+  {
+   "idx": 58,
+   "model": "base",
+   "response": "Write a response that appropriately completes the request.",
+   "correct": 0
+  },
+  {
+   "idx": 58,
+   "model": "A_small_full",
+   "response": "A system is a system of connected computers, such as a telephone line or a computer network.",
+   "correct": 0
+  },
+  {
+   "idx": 58,
+   "model": "B_medium_lora",
+   "response": "An ecosystem is a system of natural, chemical and physical conditions that support a variety of plant and animal species.",
+   "correct": 1
+  },
+  {
+   "idx": 59,
+   "model": "base",
+   "response": "The glacier has shrunk by thirty percent over the last fifty years. They believe rising temperatures are the main cause.",
+   "correct": 0,
+   "note": "Copies the input almost word for word; not a summary -> incorrect."
+  },
+  {
+   "idx": 59,
+   "model": "A_small_full",
+   "response": "The glacier has shrunk by twenty percent over the last fifty years.",
+   "correct": 0,
+   "note": "Says 'twenty percent' instead of thirty -> incorrect."
+  },
+  {
+   "idx": 59,
+   "model": "B_medium_lora",
+   "response": "Scientists have long suspected that glaciers are shrinking, but the cause is not yet known.",
+   "correct": 0
+  },
+  {
+   "idx": 60,
+   "model": "base",
+   "response": "The package arrived on Tuesday.",
+   "correct": 0
+  },
+  {
+   "idx": 60,
+   "model": "A_small_full",
+   "response": "The sentiment is neutral.",
+   "correct": 1
+  },
+  {
+   "idx": 60,
+   "model": "B_medium_lora",
+   "response": "The sentiment is positive.",
+   "correct": 0
+  },
+  {
+   "idx": 61,
+   "model": "base",
+   "response": "The simple past form of 'ride' is a simple form that is used to send a request to a website.",
+   "correct": 0
+  },
+  {
+   "idx": 61,
+   "model": "A_small_full",
+   "response": "The past tense of 'ride' is 'drove'.",
+   "correct": 0
+  },
+  {
+   "idx": 61,
+   "model": "B_medium_lora",
+   "response": "The past tense of 'ride' is 'rides'.",
+   "correct": 0
+  },
+  {
+   "idx": 62,
+   "model": "base",
+   "response": "The response is a simple text file.",
+   "correct": 0
+  },
+  {
+   "idx": 62,
+   "model": "A_small_full",
+   "response": "The attached doc is excellent.",
+   "correct": 0
+  },
+  {
+   "idx": 62,
+   "model": "B_medium_lora",
+   "response": "The attached doc is available for viewing.",
+   "correct": 0
+  },
+  {
+   "idx": 63,
+   "model": "base",
+   "response": "The verb 'fly' is now 'fly'.",
+   "correct": 0
+  },
+  {
+   "idx": 63,
+   "model": "A_small_full",
+   "response": "The past tense of 'fly' is 'fly'.",
+   "correct": 0
+  },
+  {
+   "idx": 63,
+   "model": "B_medium_lora",
+   "response": "The past tense of 'fly' is 'flyed'.",
+   "correct": 0
+  },
+  {
+   "idx": 64,
+   "model": "base",
+   "response": "Thank you.",
+   "correct": 0
+  },
+  {
+   "idx": 64,
+   "model": "A_small_full",
+   "response": "Je suis étudiant.",
+   "correct": 0
+  },
+  {
+   "idx": 64,
+   "model": "B_medium_lora",
+   "response": "Bonsoir.",
+   "correct": 0
+  },
+  {
+   "idx": 65,
+   "model": "base",
+   "response": "This is a word that is categorized as a hammer.",
+   "correct": 0
+  },
+  {
+   "idx": 65,
+   "model": "A_small_full",
+   "response": "Hammer is a tool used by humans to hammer objects.",
+   "correct": 1
+  },
+  {
+   "idx": 65,
+   "model": "B_medium_lora",
+   "response": "Hammer is a tool used to make tools.",
+   "correct": 1,
+   "note": "Category 'tool' is right; the extra clause is odd but not the point of the task -> correct."
+  }
+ ]
+}

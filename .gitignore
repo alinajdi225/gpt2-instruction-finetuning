@@ -1,0 +1,7 @@
+# Python environment
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Model checkpoints (recreated by running the notebook; too large for GitHub)
+*.pth

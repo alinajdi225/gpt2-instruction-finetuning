@@ -1,0 +1,3986 @@
+[
+  {
+    "instruction": "Define 'internet'.",
+    "input": "",
+    "output": "The internet is a global network of computers that lets people share information and communicate.",
+    "category": "definition"
+  },
+  {
+    "instruction": "What kind of thing is the following?",
+    "input": "gold",
+    "output": "Gold is a metal.",
+    "category": "categorize"
+  },
+  {
+    "instruction": "Rewrite the following sentence in passive voice.",
+    "input": "The students cleaned the classroom.",
+    "output": "The classroom was cleaned by the students.",
+    "category": "passive_voice"
+  },
+  {
+    "instruction": "Which symbol represents gold on the periodic table?",
+    "input": "",
+    "output": "The chemical symbol for gold is Au.",
+    "category": "chemical_symbol"
+  },
+  {
+    "instruction": "Rewrite the sentence with correct grammar.",
+    "input": "There is many reasons to stay.",
+    "output": "There are many reasons to stay.",
+    "category": "grammar"
+  },
+  {
+    "instruction": "Name the capital city of Austria.",
+    "input": "",
+    "output": "The capital of Austria is Vienna.",
+    "category": "capital"
+  },
+  {
+    "instruction": "What is the chemical symbol for phosphorus?",
+    "input": "",
+    "output": "The chemical symbol for phosphorus is P.",
+    "category": "chemical_symbol"
+  },
+  {
+    "instruction": "Create an example sentence containing 'happy'.",
+    "input": "",
+    "output": "She was happy to see her grandmother again.",
+    "category": "use_in_sentence"
+  },
+  {
+    "instruction": "Create an example sentence containing 'friendship'.",
+    "input": "",
+    "output": "Their friendship lasted for more than forty years.",
+    "category": "use_in_sentence"
+  },
+  {
+    "instruction": "Categorize this word.",
+    "input": "mango",
+    "output": "Mango is a fruit.",
+    "category": "categorize"
+  },
+  {
+    "instruction": "What is 9 times 6?",
+    "input": "",
+    "output": "9 times 6 equals 54.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "What is a synonym of 'silent'?",
+    "input": "",
+    "output": "A synonym for 'silent' is 'quiet'.",
+    "category": "synonym"
+  },
+  {
+    "instruction": "Give a synonym for 'choose'.",
+    "input": "",
+    "output": "A synonym for 'choose' is 'select'.",
+    "category": "synonym"
+  },
+  {
+    "instruction": "Give a short definition of empathy.",
+    "input": "",
+    "output": "Empathy is the ability to understand and share the feelings of another person.",
+    "category": "definition"
+  },
+  {
+    "instruction": "Convert 3.5 kilometers to meters.",
+    "input": "",
+    "output": "3.5 kilometers is 3500 meters.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "Translate this into French.",
+    "input": "How are you?",
+    "output": "Comment allez-vous ?",
+    "category": "translation"
+  },
+  {
+    "instruction": "What is the plural form of 'knife'?",
+    "input": "",
+    "output": "The plural form of 'knife' is 'knives'.",
+    "category": "plural"
+  },
+  {
+    "instruction": "Classify the sentiment of the following sentence as positive, negative, or neutral.",
+    "input": "The class starts at eight o'clock.",
+    "output": "The sentiment is neutral.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "Rephrase the text so it sounds professional.",
+    "input": "Your idea is awesome!",
+    "output": "Your idea is excellent.",
+    "category": "formal_rewrite"
+  },
+  {
+    "instruction": "Give the opposite of 'strong'.",
+    "input": "",
+    "output": "An antonym of 'strong' is 'weak'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "What is the capital of South Korea?",
+    "input": "",
+    "output": "The capital of South Korea is Seoul.",
+    "category": "capital"
+  },
+  {
+    "instruction": "Categorize this word.",
+    "input": "hammer",
+    "output": "Hammer is a tool.",
+    "category": "categorize"
+  },
+  {
+    "instruction": "Convert 0.5 liters to milliliters.",
+    "input": "",
+    "output": "0.5 liters is 500 milliliters.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "Translate this into Spanish.",
+    "input": "The water is cold.",
+    "output": "El agua está fría.",
+    "category": "translation"
+  },
+  {
+    "instruction": "Rewrite the sentence with correct grammar.",
+    "input": "Each of the students have a book.",
+    "output": "Each of the students has a book.",
+    "category": "grammar"
+  },
+  {
+    "instruction": "Rewrite the following sentence in passive voice.",
+    "input": "The chef cooked the meal.",
+    "output": "The meal was cooked by the chef.",
+    "category": "passive_voice"
+  },
+  {
+    "instruction": "Make this sentence more formal.",
+    "input": "He's always late, it's annoying.",
+    "output": "His frequent lateness is a cause for concern.",
+    "category": "formal_rewrite"
+  },
+  {
+    "instruction": "Rewrite the following sentence in passive voice.",
+    "input": "The mayor opened the new library.",
+    "output": "The new library was opened by the mayor.",
+    "category": "passive_voice"
+  },
+  {
+    "instruction": "What is the meaning of 'poetry'?",
+    "input": "",
+    "output": "Poetry is a form of writing that uses rhythm, imagery and carefully chosen words to express ideas and feelings.",
+    "category": "definition"
+  },
+  {
+    "instruction": "What is the longest river in Africa?",
+    "input": "",
+    "output": "The Nile is the longest river in Africa.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "What is the tallest mountain in the world?",
+    "input": "",
+    "output": "Mount Everest is the tallest mountain in the world.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Fix the grammatical errors in this sentence.",
+    "input": "He don't know nothing about it.",
+    "output": "He doesn't know anything about it.",
+    "category": "grammar"
+  },
+  {
+    "instruction": "Find a rhyme for 'star'.",
+    "input": "",
+    "output": "A word that rhymes with 'star' is 'car'.",
+    "category": "rhyme"
+  },
+  {
+    "instruction": "Provide an antonym for the following word.",
+    "input": "hard",
+    "output": "An antonym of 'hard' is 'soft'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "What is the chemical symbol for mercury?",
+    "input": "",
+    "output": "The chemical symbol for mercury is Hg.",
+    "category": "chemical_symbol"
+  },
+  {
+    "instruction": "Rewrite the following sentence in a more formal tone.",
+    "input": "I wanna quit this job.",
+    "output": "I would like to resign from this position.",
+    "category": "formal_rewrite"
+  },
+  {
+    "instruction": "What is the past tense of 'go'?",
+    "input": "",
+    "output": "The past tense of 'go' is 'went'.",
+    "category": "past_tense"
+  },
+  {
+    "instruction": "Define 'ecosystem'.",
+    "input": "",
+    "output": "An ecosystem is a community of living organisms interacting with each other and their physical environment.",
+    "category": "definition"
+  },
+  {
+    "instruction": "Correct the grammar in the following sentence.",
+    "input": "He runned to the bus stop.",
+    "output": "He ran to the bus stop.",
+    "category": "grammar"
+  },
+  {
+    "instruction": "Briefly summarize the text below.",
+    "input": "The football team trailed by two goals at half-time. In the second half they scored three times and won the championship.",
+    "output": "The football team came back from two goals down to win the championship.",
+    "category": "summary"
+  },
+  {
+    "instruction": "What is the opposite of north?",
+    "input": "",
+    "output": "The opposite of north is south.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Rewrite the sentence with correct grammar.",
+    "input": "We has a big garden.",
+    "output": "We have a big garden.",
+    "category": "grammar"
+  },
+  {
+    "instruction": "Turn this sentence into a question.",
+    "input": "They were at the party.",
+    "output": "Were they at the party?",
+    "category": "make_question"
+  },
+  {
+    "instruction": "Convert 24 hours to minutes.",
+    "input": "",
+    "output": "24 hours is 1440 minutes.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "Name the capital city of Norway.",
+    "input": "",
+    "output": "The capital of Norway is Oslo.",
+    "category": "capital"
+  },
+  {
+    "instruction": "Which programming language is known for its use in data science and its simple syntax?",
+    "input": "",
+    "output": "Python is widely used in data science and is known for its simple syntax.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Convert the verb 'cry' to its past tense.",
+    "input": "",
+    "output": "The past tense of 'cry' is 'cried'.",
+    "category": "past_tense"
+  },
+  {
+    "instruction": "There are 2 boxes with 9 flowers in each box. How many flowers are there in total?",
+    "input": "",
+    "output": "There are 18 flowers in total.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "Provide an antonym for the following word.",
+    "input": "sharp",
+    "output": "An antonym of 'sharp' is 'dull'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "Which city is the capital of Switzerland?",
+    "input": "",
+    "output": "The capital of Switzerland is Bern.",
+    "category": "capital"
+  },
+  {
+    "instruction": "Which city is the capital of Greece?",
+    "input": "",
+    "output": "The capital of Greece is Athens.",
+    "category": "capital"
+  },
+  {
+    "instruction": "Rephrase the text so it sounds professional.",
+    "input": "Got any questions?",
+    "output": "Do you have any questions?",
+    "category": "formal_rewrite"
+  },
+  {
+    "instruction": "Give the opposite of 'friend'.",
+    "input": "",
+    "output": "An antonym of 'friend' is 'enemy'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "Write a one-sentence summary of this passage.",
+    "input": "The bridge was closed for repairs for six months. It reopened yesterday with a new bicycle lane and wider footpaths.",
+    "output": "After six months of repairs, the bridge reopened with a bike lane and wider footpaths.",
+    "category": "summary"
+  },
+  {
+    "instruction": "Use the word 'whisper' in a sentence.",
+    "input": "",
+    "output": "She leaned over to whisper a secret to her friend.",
+    "category": "use_in_sentence"
+  },
+  {
+    "instruction": "What is the past tense of 'run'?",
+    "input": "",
+    "output": "The past tense of 'run' is 'ran'.",
+    "category": "past_tense"
+  },
+  {
+    "instruction": "What rhymes with 'goat'?",
+    "input": "",
+    "output": "A word that rhymes with 'goat' is 'boat'.",
+    "category": "rhyme"
+  },
+  {
+    "instruction": "Translate the following sentence into French.",
+    "input": "I like coffee.",
+    "output": "J'aime le café.",
+    "category": "translation"
+  },
+  {
+    "instruction": "Write the plural of the noun 'child'.",
+    "input": "",
+    "output": "The plural form of 'child' is 'children'.",
+    "category": "plural"
+  },
+  {
+    "instruction": "How many continents are there?",
+    "input": "",
+    "output": "There are seven continents.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Rephrase the text so it sounds professional.",
+    "input": "I'm gonna be late.",
+    "output": "I will be arriving late.",
+    "category": "formal_rewrite"
+  },
+  {
+    "instruction": "Change this sentence to the passive voice.",
+    "input": "Maria baked a chocolate cake.",
+    "output": "A chocolate cake was baked by Maria.",
+    "category": "passive_voice"
+  },
+  {
+    "instruction": "Give the opposite of 'increase'.",
+    "input": "",
+    "output": "An antonym of 'increase' is 'decrease'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "Define 'neural network'.",
+    "input": "",
+    "output": "A neural network is a machine learning model made of layers of connected units that learn patterns from data.",
+    "category": "definition"
+  },
+  {
+    "instruction": "Find a rhyme for 'rain'.",
+    "input": "",
+    "output": "A word that rhymes with 'rain' is 'train'.",
+    "category": "rhyme"
+  },
+  {
+    "instruction": "Write a sentence using the word 'delicious'.",
+    "input": "",
+    "output": "My father made a delicious soup for dinner.",
+    "category": "use_in_sentence"
+  },
+  {
+    "instruction": "Rewrite the following sentence in passive voice.",
+    "input": "The wind knocked over the tree.",
+    "output": "The tree was knocked over by the wind.",
+    "category": "passive_voice"
+  },
+  {
+    "instruction": "Convert the sentence from active to passive voice.",
+    "input": "The company hired three new engineers.",
+    "output": "Three new engineers were hired by the company.",
+    "category": "passive_voice"
+  },
+  {
+    "instruction": "Convert the verb 'stop' to its past tense.",
+    "input": "",
+    "output": "The past tense of 'stop' is 'stopped'.",
+    "category": "past_tense"
+  },
+  {
+    "instruction": "Create an example sentence containing 'celebrate'.",
+    "input": "",
+    "output": "We will celebrate her graduation with a dinner.",
+    "category": "use_in_sentence"
+  },
+  {
+    "instruction": "Give the chemical symbol of iron.",
+    "input": "",
+    "output": "The chemical symbol for iron is Fe.",
+    "category": "chemical_symbol"
+  },
+  {
+    "instruction": "Provide an antonym for the following word.",
+    "input": "light",
+    "output": "An antonym of 'light' is 'dark'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "Rewrite the sentence with correct grammar.",
+    "input": "He go to school every day.",
+    "output": "He goes to school every day.",
+    "category": "grammar"
+  },
+  {
+    "instruction": "Define 'verb'.",
+    "input": "",
+    "output": "A verb is a word that describes an action, state or occurrence.",
+    "category": "definition"
+  },
+  {
+    "instruction": "How many meters is 1000 centimeters?",
+    "input": "",
+    "output": "1000 centimeters is 10 meters.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "Fix the grammatical errors in this sentence.",
+    "input": "I am agree with you.",
+    "output": "I agree with you.",
+    "category": "grammar"
+  },
+  {
+    "instruction": "Translate this into French.",
+    "input": "Good morning.",
+    "output": "Bonjour.",
+    "category": "translation"
+  },
+  {
+    "instruction": "What is the past tense of 'seek'?",
+    "input": "",
+    "output": "The past tense of 'seek' is 'sought'.",
+    "category": "past_tense"
+  },
+  {
+    "instruction": "Write the plural of the noun 'fish'.",
+    "input": "",
+    "output": "The plural form of 'fish' is 'fish'.",
+    "category": "plural"
+  },
+  {
+    "instruction": "Convert the sentence from active to passive voice.",
+    "input": "The dog dug a hole in the garden.",
+    "output": "A hole was dug in the garden by the dog.",
+    "category": "passive_voice"
+  },
+  {
+    "instruction": "Turn this sentence into a question.",
+    "input": "The children are asleep.",
+    "output": "Are the children asleep?",
+    "category": "make_question"
+  },
+  {
+    "instruction": "Make this sentence more formal.",
+    "input": "Let's grab lunch sometime.",
+    "output": "I would be pleased to have lunch with you at a convenient time.",
+    "category": "formal_rewrite"
+  },
+  {
+    "instruction": "Which city is the capital of Saudi Arabia?",
+    "input": "",
+    "output": "The capital of Saudi Arabia is Riyadh.",
+    "category": "capital"
+  },
+  {
+    "instruction": "Give a short definition of volcano.",
+    "input": "",
+    "output": "A volcano is an opening in the Earth's crust through which lava, ash and gases erupt.",
+    "category": "definition"
+  },
+  {
+    "instruction": "What is an antonym of 'calm'?",
+    "input": "",
+    "output": "An antonym of 'calm' is 'anxious'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "Name the capital city of New Zealand.",
+    "input": "",
+    "output": "The capital of New Zealand is Wellington.",
+    "category": "capital"
+  },
+  {
+    "instruction": "Use the word 'journey' in a sentence.",
+    "input": "",
+    "output": "The journey from Beirut to Paris took five hours.",
+    "category": "use_in_sentence"
+  },
+  {
+    "instruction": "Find a word that means the opposite of 'deep'.",
+    "input": "",
+    "output": "An antonym of 'deep' is 'shallow'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "Calculate 48 + 36.",
+    "input": "",
+    "output": "48 plus 36 equals 84.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "Is the sentiment of this text positive, negative, or neutral?",
+    "input": "I am so disappointed with this phone.",
+    "output": "The sentiment is negative.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "Provide an antonym for the following word.",
+    "input": "cheap",
+    "output": "An antonym of 'cheap' is 'expensive'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "Which blood cells fight infection?",
+    "input": "",
+    "output": "White blood cells fight infection.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Find a rhyme for 'house'.",
+    "input": "",
+    "output": "A word that rhymes with 'house' is 'mouse'.",
+    "category": "rhyme"
+  },
+  {
+    "instruction": "Classify the sentiment of the following sentence as positive, negative, or neutral.",
+    "input": "This recipe turned out delicious.",
+    "output": "The sentiment is positive.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "How many hours are in 2 days?",
+    "input": "",
+    "output": "There are 48 hours in 2 days.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "Convert 5 hours to minutes.",
+    "input": "",
+    "output": "5 hours is 300 minutes.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "Convert 150 centimeters to meters.",
+    "input": "",
+    "output": "150 centimeters is 1.5 meters.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "Classify the sentiment of the following sentence as positive, negative, or neutral.",
+    "input": "What a wonderful surprise, thank you so much!",
+    "output": "The sentiment is positive.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "Convert the verb 'grow' to its past tense.",
+    "input": "",
+    "output": "The past tense of 'grow' is 'grew'.",
+    "category": "past_tense"
+  },
+  {
+    "instruction": "Translate the following sentence into Spanish.",
+    "input": "My name is Ana.",
+    "output": "Me llamo Ana.",
+    "category": "translation"
+  },
+  {
+    "instruction": "Translate the following sentence into French.",
+    "input": "The dog is small.",
+    "output": "Le chien est petit.",
+    "category": "translation"
+  },
+  {
+    "instruction": "Name the capital city of Argentina.",
+    "input": "",
+    "output": "The capital of Argentina is Buenos Aires.",
+    "category": "capital"
+  },
+  {
+    "instruction": "Convert the verb 'walk' to its past tense.",
+    "input": "",
+    "output": "The past tense of 'walk' is 'walked'.",
+    "category": "past_tense"
+  },
+  {
+    "instruction": "There are 3 boxes with 5 stickers in each box. How many stickers are there in total?",
+    "input": "",
+    "output": "There are 15 stickers in total.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "What is 64 plus 18?",
+    "input": "",
+    "output": "64 plus 18 equals 82.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "Is the sentiment of this text positive, negative, or neutral?",
+    "input": "I regret buying this laptop.",
+    "output": "The sentiment is negative.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "There are 3 boxes with 9 apples in each box. How many apples are there in total?",
+    "input": "",
+    "output": "There are 27 apples in total.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "How many players are on a football (soccer) team on the field?",
+    "input": "",
+    "output": "A football team has eleven players on the field.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "What is the capital of Peru?",
+    "input": "",
+    "output": "The capital of Peru is Lima.",
+    "category": "capital"
+  },
+  {
+    "instruction": "Provide an antonym for the following word.",
+    "input": "true",
+    "output": "An antonym of 'true' is 'false'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "Rephrase the text so it sounds professional.",
+    "input": "This plan is kinda bad.",
+    "output": "This plan has some significant weaknesses.",
+    "category": "formal_rewrite"
+  },
+  {
+    "instruction": "Explain what 'satellite' means in one sentence.",
+    "input": "",
+    "output": "A satellite is an object that orbits a planet, such as the Moon or an artificial communications satellite.",
+    "category": "definition"
+  },
+  {
+    "instruction": "Give a word that rhymes with 'fun'.",
+    "input": "",
+    "output": "A word that rhymes with 'fun' is 'sun'.",
+    "category": "rhyme"
+  },
+  {
+    "instruction": "How many hours are in 10 days?",
+    "input": "",
+    "output": "There are 240 hours in 10 days.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "Correct the grammar in the following sentence.",
+    "input": "I didn't saw anything.",
+    "output": "I didn't see anything.",
+    "category": "grammar"
+  },
+  {
+    "instruction": "What does a thermometer measure?",
+    "input": "",
+    "output": "A thermometer measures temperature.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "What is an antonym of 'hot'?",
+    "input": "",
+    "output": "An antonym of 'hot' is 'cold'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "Provide an antonym for the following word.",
+    "input": "clean",
+    "output": "An antonym of 'clean' is 'dirty'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "Translate the following sentence into French.",
+    "input": "I live in Paris.",
+    "output": "J'habite à Paris.",
+    "category": "translation"
+  },
+  {
+    "instruction": "Categorize this word.",
+    "input": "whale",
+    "output": "Whale is a mammal.",
+    "category": "categorize"
+  },
+  {
+    "instruction": "Translate this into Spanish.",
+    "input": "Thank you very much.",
+    "output": "Muchas gracias.",
+    "category": "translation"
+  },
+  {
+    "instruction": "Translate the following sentence into French.",
+    "input": "Excuse me.",
+    "output": "Excusez-moi.",
+    "category": "translation"
+  },
+  {
+    "instruction": "Determine whether the following review is positive, negative, or neutral.",
+    "input": "Everyone at the party had a great time.",
+    "output": "The sentiment is positive.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "Rewrite the following sentence in passive voice.",
+    "input": "The scientists discovered a new species.",
+    "output": "A new species was discovered by the scientists.",
+    "category": "passive_voice"
+  },
+  {
+    "instruction": "Provide an antonym for the following word.",
+    "input": "arrive",
+    "output": "An antonym of 'arrive' is 'depart'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "Give a synonym for 'difficult'.",
+    "input": "",
+    "output": "A synonym for 'difficult' is 'challenging'.",
+    "category": "synonym"
+  },
+  {
+    "instruction": "Provide an antonym for the following word.",
+    "input": "begin",
+    "output": "An antonym of 'begin' is 'end'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "Suggest a word with the same meaning as 'gift'.",
+    "input": "",
+    "output": "A synonym for 'gift' is 'present'.",
+    "category": "synonym"
+  },
+  {
+    "instruction": "Find a rhyme for 'go'.",
+    "input": "",
+    "output": "A word that rhymes with 'go' is 'snow'.",
+    "category": "rhyme"
+  },
+  {
+    "instruction": "Convert 5 kilometers to meters.",
+    "input": "",
+    "output": "5 kilometers is 5000 meters.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "Which city is the capital of Lebanon?",
+    "input": "",
+    "output": "The capital of Lebanon is Beirut.",
+    "category": "capital"
+  },
+  {
+    "instruction": "Categorize this word.",
+    "input": "lizard",
+    "output": "Lizard is a reptile.",
+    "category": "categorize"
+  },
+  {
+    "instruction": "Provide an antonym for the word 'open'.",
+    "input": "",
+    "output": "An antonym of 'open' is 'closed'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "Convert the sentence from active to passive voice.",
+    "input": "The manager signed the contract.",
+    "output": "The contract was signed by the manager.",
+    "category": "passive_voice"
+  },
+  {
+    "instruction": "Suggest a word with the same meaning as 'tired'.",
+    "input": "",
+    "output": "A synonym for 'tired' is 'exhausted'.",
+    "category": "synonym"
+  },
+  {
+    "instruction": "Is the sentiment of this text positive, negative, or neutral?",
+    "input": "I'm thrilled with the results of the project.",
+    "output": "The sentiment is positive.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "Briefly summarize the text below.",
+    "input": "Regular exercise strengthens the heart, improves mood and helps people sleep better. Doctors recommend at least 150 minutes of moderate activity each week.",
+    "output": "Regular exercise benefits the heart, mood and sleep, and doctors recommend 150 minutes a week.",
+    "category": "summary"
+  },
+  {
+    "instruction": "Name the capital city of Italy.",
+    "input": "",
+    "output": "The capital of Italy is Rome.",
+    "category": "capital"
+  },
+  {
+    "instruction": "What is the sum of the angles in a triangle?",
+    "input": "",
+    "output": "The angles in a triangle add up to 180 degrees.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Calculate 9 + 13.",
+    "input": "",
+    "output": "9 plus 13 equals 22.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "Write the plural of the noun 'tooth'.",
+    "input": "",
+    "output": "The plural form of 'tooth' is 'teeth'.",
+    "category": "plural"
+  },
+  {
+    "instruction": "Create an example sentence containing 'courage'.",
+    "input": "",
+    "output": "It took courage to speak in front of the whole school.",
+    "category": "use_in_sentence"
+  },
+  {
+    "instruction": "Provide an antonym for the following word.",
+    "input": "optimistic",
+    "output": "An antonym of 'optimistic' is 'pessimistic'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "Omar had 11 flowers and gave away 4. How many flowers are left?",
+    "input": "",
+    "output": "Omar has 7 flowers left.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "Convert the sentence from active to passive voice.",
+    "input": "The cat chased the mouse.",
+    "output": "The mouse was chased by the cat.",
+    "category": "passive_voice"
+  },
+  {
+    "instruction": "How many milliliters are in 2 liters?",
+    "input": "",
+    "output": "2 liters is 2000 milliliters.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "What is 15°C in Fahrenheit?",
+    "input": "",
+    "output": "15 degrees Celsius is 59 degrees Fahrenheit.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "Find a word that means the opposite of 'success'.",
+    "input": "",
+    "output": "An antonym of 'success' is 'failure'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "Correct the grammar in the following sentence.",
+    "input": "She can sings very well.",
+    "output": "She can sing very well.",
+    "category": "grammar"
+  },
+  {
+    "instruction": "Convert 40 degrees Celsius to Fahrenheit.",
+    "input": "",
+    "output": "40 degrees Celsius is 104 degrees Fahrenheit.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "Omar has 39 apples and buys 6 more. How many apples does Omar have now?",
+    "input": "",
+    "output": "Omar has 45 apples now.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "Which planet is known as the Red Planet?",
+    "input": "",
+    "output": "Mars is known as the Red Planet.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Maya shares 30 cookies equally among 5 friends. How many cookies does each friend get?",
+    "input": "",
+    "output": "Each friend gets 6 cookies.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "Convert the sentence from active to passive voice.",
+    "input": "The artist painted a beautiful portrait.",
+    "output": "A beautiful portrait was painted by the artist.",
+    "category": "passive_voice"
+  },
+  {
+    "instruction": "What is the largest organ of the human body?",
+    "input": "",
+    "output": "The skin is the largest organ of the human body.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Rewrite the statement as a question.",
+    "input": "She is a doctor.",
+    "output": "Is she a doctor?",
+    "category": "make_question"
+  },
+  {
+    "instruction": "Which vitamin does the body make from sunlight?",
+    "input": "",
+    "output": "The body makes vitamin D from sunlight.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Rewrite the following sentence in passive voice.",
+    "input": "The jury reached a verdict.",
+    "output": "A verdict was reached by the jury.",
+    "category": "passive_voice"
+  },
+  {
+    "instruction": "Summarize the following text in one sentence.",
+    "input": "The city council met on Monday to discuss the new park. After a long debate, members voted to approve the budget, and construction will start in the spring.",
+    "output": "The city council approved the budget for a new park, with construction starting in spring.",
+    "category": "summary"
+  },
+  {
+    "instruction": "Translate this into French.",
+    "input": "The weather is nice.",
+    "output": "Il fait beau.",
+    "category": "translation"
+  },
+  {
+    "instruction": "Which city is the capital of Japan?",
+    "input": "",
+    "output": "The capital of Japan is Tokyo.",
+    "category": "capital"
+  },
+  {
+    "instruction": "Change this sentence to the passive voice.",
+    "input": "Engineers built the dam in 1950.",
+    "output": "The dam was built by engineers in 1950.",
+    "category": "passive_voice"
+  },
+  {
+    "instruction": "Give the plural of 'woman'.",
+    "input": "",
+    "output": "The plural form of 'woman' is 'women'.",
+    "category": "plural"
+  },
+  {
+    "instruction": "Give a synonym for 'shout'.",
+    "input": "",
+    "output": "A synonym for 'shout' is 'yell'.",
+    "category": "synonym"
+  },
+  {
+    "instruction": "What is the largest planet in our solar system?",
+    "input": "",
+    "output": "The largest planet in our solar system is Jupiter.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "What is 35°C in Fahrenheit?",
+    "input": "",
+    "output": "35 degrees Celsius is 95 degrees Fahrenheit.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "Maya shares 24 cards equally among 3 friends. How many cards does each friend get?",
+    "input": "",
+    "output": "Each friend gets 8 cards.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "Is the sentiment of this text positive, negative, or neutral?",
+    "input": "The staff were friendly and very helpful.",
+    "output": "The sentiment is positive.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "Which city is the capital of Chile?",
+    "input": "",
+    "output": "The capital of Chile is Santiago.",
+    "category": "capital"
+  },
+  {
+    "instruction": "Provide an antonym for the following word.",
+    "input": "public",
+    "output": "An antonym of 'public' is 'private'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "Rewrite the sentence with correct grammar.",
+    "input": "I goed to the market yesterday.",
+    "output": "I went to the market yesterday.",
+    "category": "grammar"
+  },
+  {
+    "instruction": "Fix the grammatical errors in this sentence.",
+    "input": "The dogs is barking loudly.",
+    "output": "The dogs are barking loudly.",
+    "category": "grammar"
+  },
+  {
+    "instruction": "Which symbol represents carbon on the periodic table?",
+    "input": "",
+    "output": "The chemical symbol for carbon is C.",
+    "category": "chemical_symbol"
+  },
+  {
+    "instruction": "Write a sentence using the word 'puzzle'.",
+    "input": "",
+    "output": "The children solved the puzzle in ten minutes.",
+    "category": "use_in_sentence"
+  },
+  {
+    "instruction": "What is the meaning of 'evaporation'?",
+    "input": "",
+    "output": "Evaporation is the process in which a liquid turns into a gas, usually because of heat.",
+    "category": "definition"
+  },
+  {
+    "instruction": "Summarize the following text in one sentence.",
+    "input": "Heavy rain fell throughout the night, causing the river to overflow. Several roads were closed and schools in the area were cancelled.",
+    "output": "Overnight rain flooded the river, closing roads and schools.",
+    "category": "summary"
+  },
+  {
+    "instruction": "Turn this sentence into a question.",
+    "input": "It will rain tomorrow.",
+    "output": "Will it rain tomorrow?",
+    "category": "make_question"
+  },
+  {
+    "instruction": "Rewrite the following sentence in passive voice.",
+    "input": "The police arrested the thief.",
+    "output": "The thief was arrested by the police.",
+    "category": "passive_voice"
+  },
+  {
+    "instruction": "Create an example sentence containing 'ancient'.",
+    "input": "",
+    "output": "The ancient castle stood on top of the hill.",
+    "category": "use_in_sentence"
+  },
+  {
+    "instruction": "Convert the following statement into a yes/no question.",
+    "input": "She speaks three languages.",
+    "output": "Does she speak three languages?",
+    "category": "make_question"
+  },
+  {
+    "instruction": "Rewrite the statement as a question.",
+    "input": "We should leave early.",
+    "output": "Should we leave early?",
+    "category": "make_question"
+  },
+  {
+    "instruction": "What is the capital of Finland?",
+    "input": "",
+    "output": "The capital of Finland is Helsinki.",
+    "category": "capital"
+  },
+  {
+    "instruction": "Write the plural of the noun 'foot'.",
+    "input": "",
+    "output": "The plural form of 'foot' is 'feet'.",
+    "category": "plural"
+  },
+  {
+    "instruction": "Rewrite the following sentence in a more formal tone.",
+    "input": "Thanks a lot for the help!",
+    "output": "Thank you very much for your assistance.",
+    "category": "formal_rewrite"
+  },
+  {
+    "instruction": "Convert 0 degrees Celsius to Fahrenheit.",
+    "input": "",
+    "output": "0 degrees Celsius is 32 degrees Fahrenheit.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "Convert 1.5 kilograms to grams.",
+    "input": "",
+    "output": "1.5 kilograms is 1500 grams.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "What is the meaning of 'erosion'?",
+    "input": "",
+    "output": "Erosion is the gradual wearing away of rock or soil by wind, water or ice.",
+    "category": "definition"
+  },
+  {
+    "instruction": "Convert the sentence from active to passive voice.",
+    "input": "The baby broke the vase.",
+    "output": "The vase was broken by the baby.",
+    "category": "passive_voice"
+  },
+  {
+    "instruction": "What is the plural of 'information'?",
+    "input": "",
+    "output": "'Information' is uncountable and has no plural form.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Give the opposite of 'noisy'.",
+    "input": "",
+    "output": "An antonym of 'noisy' is 'quiet'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "Write a sentence using the word 'gentle'.",
+    "input": "",
+    "output": "The nurse was gentle with the frightened child.",
+    "category": "use_in_sentence"
+  },
+  {
+    "instruction": "There are 5 boxes with 2 cards in each box. How many cards are there in total?",
+    "input": "",
+    "output": "There are 10 cards in total.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "Give the opposite of 'buy'.",
+    "input": "",
+    "output": "An antonym of 'buy' is 'sell'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "Convert 90 minutes to hours.",
+    "input": "",
+    "output": "90 minutes is 1.5 hours.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "Determine whether the following review is positive, negative, or neutral.",
+    "input": "The traffic this morning was terrible.",
+    "output": "The sentiment is negative.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "Which symbol represents tin on the periodic table?",
+    "input": "",
+    "output": "The chemical symbol for tin is Sn.",
+    "category": "chemical_symbol"
+  },
+  {
+    "instruction": "Categorize this word.",
+    "input": "pine",
+    "output": "Pine is a tree.",
+    "category": "categorize"
+  },
+  {
+    "instruction": "Translate this into French.",
+    "input": "What is your name?",
+    "output": "Comment vous appelez-vous ?",
+    "category": "translation"
+  },
+  {
+    "instruction": "Explain what 'recycling' means in one sentence.",
+    "input": "",
+    "output": "Recycling is the process of turning waste materials into new products.",
+    "category": "definition"
+  },
+  {
+    "instruction": "Which instrument has 88 keys?",
+    "input": "",
+    "output": "The piano has 88 keys.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "What is a synonym of 'damp'?",
+    "input": "",
+    "output": "A synonym for 'damp' is 'moist'.",
+    "category": "synonym"
+  },
+  {
+    "instruction": "Name the capital city of Vietnam.",
+    "input": "",
+    "output": "The capital of Vietnam is Hanoi.",
+    "category": "capital"
+  },
+  {
+    "instruction": "Give a short definition of hypothesis.",
+    "input": "",
+    "output": "A hypothesis is a testable prediction or explanation that can be investigated through experiments.",
+    "category": "definition"
+  },
+  {
+    "instruction": "What is the chemical symbol for calcium?",
+    "input": "",
+    "output": "The chemical symbol for calcium is Ca.",
+    "category": "chemical_symbol"
+  },
+  {
+    "instruction": "Correct the grammar in the following sentence.",
+    "input": "I seen that movie last week.",
+    "output": "I saw that movie last week.",
+    "category": "grammar"
+  },
+  {
+    "instruction": "Rewrite the sentence with correct grammar.",
+    "input": "We was late for the meeting.",
+    "output": "We were late for the meeting.",
+    "category": "grammar"
+  },
+  {
+    "instruction": "What is the chemical symbol for fluorine?",
+    "input": "",
+    "output": "The chemical symbol for fluorine is F.",
+    "category": "chemical_symbol"
+  },
+  {
+    "instruction": "Is the sentiment of this text positive, negative, or neutral?",
+    "input": "The battery dies after an hour, which is awful.",
+    "output": "The sentiment is negative.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "Suggest a word with the same meaning as 'beautiful'.",
+    "input": "",
+    "output": "A synonym for 'beautiful' is 'gorgeous'.",
+    "category": "synonym"
+  },
+  {
+    "instruction": "Translate this into Spanish.",
+    "input": "Good night.",
+    "output": "Buenas noches.",
+    "category": "translation"
+  },
+  {
+    "instruction": "Which city is the capital of Ireland?",
+    "input": "",
+    "output": "The capital of Ireland is Dublin.",
+    "category": "capital"
+  },
+  {
+    "instruction": "Give a synonym for 'smart'.",
+    "input": "",
+    "output": "A synonym for 'smart' is 'intelligent'.",
+    "category": "synonym"
+  },
+  {
+    "instruction": "Make this sentence more formal.",
+    "input": "We got your email.",
+    "output": "We have received your email.",
+    "category": "formal_rewrite"
+  },
+  {
+    "instruction": "Rephrase the text so it sounds professional.",
+    "input": "Tell me if you need anything.",
+    "output": "Please let me know if you require any assistance.",
+    "category": "formal_rewrite"
+  },
+  {
+    "instruction": "Classify the sentiment of the following sentence as positive, negative, or neutral.",
+    "input": "My order was wrong for the third time.",
+    "output": "The sentiment is negative.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "How many legs does a spider have?",
+    "input": "",
+    "output": "A spider has eight legs.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Translate the following sentence into French.",
+    "input": "The bread is fresh.",
+    "output": "Le pain est frais.",
+    "category": "translation"
+  },
+  {
+    "instruction": "Give the simple past form of 'think'.",
+    "input": "",
+    "output": "The past tense of 'think' is 'thought'.",
+    "category": "past_tense"
+  },
+  {
+    "instruction": "What is 25°C in Fahrenheit?",
+    "input": "",
+    "output": "25 degrees Celsius is 77 degrees Fahrenheit.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "Fix the grammatical errors in this sentence.",
+    "input": "She don't like apples.",
+    "output": "She doesn't like apples.",
+    "category": "grammar"
+  },
+  {
+    "instruction": "Translate the following sentence into Spanish.",
+    "input": "I live in the city.",
+    "output": "Vivo en la ciudad.",
+    "category": "translation"
+  },
+  {
+    "instruction": "Write the plural of the noun 'crisis'.",
+    "input": "",
+    "output": "The plural form of 'crisis' is 'crises'.",
+    "category": "plural"
+  },
+  {
+    "instruction": "Change this sentence to the passive voice.",
+    "input": "Lightning struck the old oak tree.",
+    "output": "The old oak tree was struck by lightning.",
+    "category": "passive_voice"
+  },
+  {
+    "instruction": "Classify the following item into its category.",
+    "input": "oak",
+    "output": "Oak is a tree.",
+    "category": "categorize"
+  },
+  {
+    "instruction": "Write the plural of the noun 'potato'.",
+    "input": "",
+    "output": "The plural form of 'potato' is 'potatoes'.",
+    "category": "plural"
+  },
+  {
+    "instruction": "Which symbol represents platinum on the periodic table?",
+    "input": "",
+    "output": "The chemical symbol for platinum is Pt.",
+    "category": "chemical_symbol"
+  },
+  {
+    "instruction": "What is the freezing point of water in Fahrenheit?",
+    "input": "",
+    "output": "Water freezes at 32 degrees Fahrenheit.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Lina shares 25 pencils equally among 5 friends. How many pencils does each friend get?",
+    "input": "",
+    "output": "Each friend gets 5 pencils.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "Find a word that means the opposite of 'expand'.",
+    "input": "",
+    "output": "An antonym of 'expand' is 'contract'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "Provide an antonym for the following word.",
+    "input": "victory",
+    "output": "An antonym of 'victory' is 'defeat'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "Convert 100 degrees Celsius to Fahrenheit.",
+    "input": "",
+    "output": "100 degrees Celsius is 212 degrees Fahrenheit.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "Provide an antonym for the following word.",
+    "input": "early",
+    "output": "An antonym of 'early' is 'late'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "What is a synonym of 'help'?",
+    "input": "",
+    "output": "A synonym for 'help' is 'assist'.",
+    "category": "synonym"
+  },
+  {
+    "instruction": "What is 7 times 8?",
+    "input": "",
+    "output": "7 times 8 equals 56.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "What kind of thing is the following?",
+    "input": "ant",
+    "output": "Ant is an insect.",
+    "category": "categorize"
+  },
+  {
+    "instruction": "Is the sentiment of this text positive, negative, or neutral?",
+    "input": "The museum has three floors.",
+    "output": "The sentiment is neutral.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "Give the simple past form of 'break'.",
+    "input": "",
+    "output": "The past tense of 'break' is 'broke'.",
+    "category": "past_tense"
+  },
+  {
+    "instruction": "Categorize this word.",
+    "input": "carrot",
+    "output": "Carrot is a vegetable.",
+    "category": "categorize"
+  },
+  {
+    "instruction": "Which city is the capital of France?",
+    "input": "",
+    "output": "The capital of France is Paris.",
+    "category": "capital"
+  },
+  {
+    "instruction": "Name the capital city of Egypt.",
+    "input": "",
+    "output": "The capital of Egypt is Cairo.",
+    "category": "capital"
+  },
+  {
+    "instruction": "Name the capital city of Denmark.",
+    "input": "",
+    "output": "The capital of Denmark is Copenhagen.",
+    "category": "capital"
+  },
+  {
+    "instruction": "Translate the following sentence into French.",
+    "input": "We are happy.",
+    "output": "Nous sommes heureux.",
+    "category": "translation"
+  },
+  {
+    "instruction": "What is the largest country by area?",
+    "input": "",
+    "output": "Russia is the largest country by area.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "What is 10°C in Fahrenheit?",
+    "input": "",
+    "output": "10 degrees Celsius is 50 degrees Fahrenheit.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "Which symbol represents aluminium on the periodic table?",
+    "input": "",
+    "output": "The chemical symbol for aluminium is Al.",
+    "category": "chemical_symbol"
+  },
+  {
+    "instruction": "What is the plural form of 'deer'?",
+    "input": "",
+    "output": "The plural form of 'deer' is 'deer'.",
+    "category": "plural"
+  },
+  {
+    "instruction": "Nora has 11 apples and buys 4 more. How many apples does Nora have now?",
+    "input": "",
+    "output": "Nora has 15 apples now.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "Give the opposite of 'polite'.",
+    "input": "",
+    "output": "An antonym of 'polite' is 'rude'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "What is the chemical symbol for oxygen?",
+    "input": "",
+    "output": "The chemical symbol for oxygen is O.",
+    "category": "chemical_symbol"
+  },
+  {
+    "instruction": "Write the plural of the noun 'mouse'.",
+    "input": "",
+    "output": "The plural form of 'mouse' is 'mice'.",
+    "category": "plural"
+  },
+  {
+    "instruction": "Is the sentiment of this text positive, negative, or neutral?",
+    "input": "This is the best day of my life.",
+    "output": "The sentiment is positive.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "Which city is the capital of Iran?",
+    "input": "",
+    "output": "The capital of Iran is Tehran.",
+    "category": "capital"
+  },
+  {
+    "instruction": "Provide an antonym for the following word.",
+    "input": "maximum",
+    "output": "An antonym of 'maximum' is 'minimum'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "Suggest a word with the same meaning as 'buy'.",
+    "input": "",
+    "output": "A synonym for 'buy' is 'purchase'.",
+    "category": "synonym"
+  },
+  {
+    "instruction": "Give the chemical symbol of uranium.",
+    "input": "",
+    "output": "The chemical symbol for uranium is U.",
+    "category": "chemical_symbol"
+  },
+  {
+    "instruction": "Summarize the following text in one sentence.",
+    "input": "Maria studied every evening for a month before her driving test. On the day of the test she was nervous, but she passed on her first try.",
+    "output": "After a month of study, Maria passed her driving test on the first try.",
+    "category": "summary"
+  },
+  {
+    "instruction": "Categorize this word.",
+    "input": "banana",
+    "output": "Banana is a fruit.",
+    "category": "categorize"
+  },
+  {
+    "instruction": "Find a rhyme for 'red'.",
+    "input": "",
+    "output": "A word that rhymes with 'red' is 'bed'.",
+    "category": "rhyme"
+  },
+  {
+    "instruction": "Change this sentence to the passive voice.",
+    "input": "My brother fixed the bicycle.",
+    "output": "The bicycle was fixed by my brother.",
+    "category": "passive_voice"
+  },
+  {
+    "instruction": "Is the sentiment of this text positive, negative, or neutral?",
+    "input": "She moved to Berlin last year.",
+    "output": "The sentiment is neutral.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "What is the past tense of 'catch'?",
+    "input": "",
+    "output": "The past tense of 'catch' is 'caught'.",
+    "category": "past_tense"
+  },
+  {
+    "instruction": "Write a sentence using the word 'curious'.",
+    "input": "",
+    "output": "The curious kitten explored every corner of the house.",
+    "category": "use_in_sentence"
+  },
+  {
+    "instruction": "Omar shares 24 apples equally among 8 friends. How many apples does each friend get?",
+    "input": "",
+    "output": "Each friend gets 3 apples.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "Leo has 29 books and buys 13 more. How many books does Leo have now?",
+    "input": "",
+    "output": "Leo has 42 books now.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "Is the sentiment of this text positive, negative, or neutral?",
+    "input": "The movie's ending was a complete letdown.",
+    "output": "The sentiment is negative.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "Who invented the telephone?",
+    "input": "",
+    "output": "Alexander Graham Bell is credited with inventing the telephone.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Rewrite the statement as a question.",
+    "input": "He plays the guitar.",
+    "output": "Does he play the guitar?",
+    "category": "make_question"
+  },
+  {
+    "instruction": "Give a synonym for 'simple'.",
+    "input": "",
+    "output": "A synonym for 'simple' is 'easy'.",
+    "category": "synonym"
+  },
+  {
+    "instruction": "Summarize the following text in one sentence.",
+    "input": "Bees pollinate many of the crops that humans eat. Without them, foods such as apples, almonds and blueberries would become much harder to grow.",
+    "output": "Bees are essential pollinators for many food crops.",
+    "category": "summary"
+  },
+  {
+    "instruction": "Convert 1.5 hours to minutes.",
+    "input": "",
+    "output": "1.5 hours is 90 minutes.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "Determine whether the following review is positive, negative, or neutral.",
+    "input": "I can't wait to visit again, it was perfect.",
+    "output": "The sentiment is positive.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "Classify the sentiment of the following sentence as positive, negative, or neutral.",
+    "input": "The package arrived on Tuesday.",
+    "output": "The sentiment is neutral.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "Provide an antonym for the following word.",
+    "input": "simple",
+    "output": "An antonym of 'simple' is 'complex'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "Name the capital city of Kenya.",
+    "input": "",
+    "output": "The capital of Kenya is Nairobi.",
+    "category": "capital"
+  },
+  {
+    "instruction": "Is the sentiment of this text positive, negative, or neutral?",
+    "input": "The concert was amazing and the crowd was full of energy.",
+    "output": "The sentiment is positive.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "Rewrite the following sentence in passive voice.",
+    "input": "The committee approved the proposal.",
+    "output": "The proposal was approved by the committee.",
+    "category": "passive_voice"
+  },
+  {
+    "instruction": "Categorize this word.",
+    "input": "granite",
+    "output": "Granite is a rock.",
+    "category": "categorize"
+  },
+  {
+    "instruction": "What is the smallest prime number?",
+    "input": "",
+    "output": "The smallest prime number is 2.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Translate this into Spanish.",
+    "input": "The house is big.",
+    "output": "La casa es grande.",
+    "category": "translation"
+  },
+  {
+    "instruction": "Leo had 18 cookies and gave away 10. How many cookies are left?",
+    "input": "",
+    "output": "Leo has 8 cookies left.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "Translate the following sentence into Spanish.",
+    "input": "We are friends.",
+    "output": "Somos amigos.",
+    "category": "translation"
+  },
+  {
+    "instruction": "How many grams are in 10 kilograms?",
+    "input": "",
+    "output": "10 kilograms is 10000 grams.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "What is the capital of Portugal?",
+    "input": "",
+    "output": "The capital of Portugal is Lisbon.",
+    "category": "capital"
+  },
+  {
+    "instruction": "Give the simple past form of 'freeze'.",
+    "input": "",
+    "output": "The past tense of 'freeze' is 'froze'.",
+    "category": "past_tense"
+  },
+  {
+    "instruction": "Give the chemical symbol of helium.",
+    "input": "",
+    "output": "The chemical symbol for helium is He.",
+    "category": "chemical_symbol"
+  },
+  {
+    "instruction": "What is a synonym of 'enormous'?",
+    "input": "",
+    "output": "A synonym for 'enormous' is 'huge'.",
+    "category": "synonym"
+  },
+  {
+    "instruction": "How many hours is 300 minutes?",
+    "input": "",
+    "output": "300 minutes is 5 hours.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "Write a sentence using the word 'electricity'.",
+    "input": "",
+    "output": "The storm cut off the electricity for the whole town.",
+    "category": "use_in_sentence"
+  },
+  {
+    "instruction": "Rewrite the following sentence in a more formal tone.",
+    "input": "Sorry, I can't make it.",
+    "output": "I apologise, but I will be unable to attend.",
+    "category": "formal_rewrite"
+  },
+  {
+    "instruction": "Which symbol represents sulfur on the periodic table?",
+    "input": "",
+    "output": "The chemical symbol for sulfur is S.",
+    "category": "chemical_symbol"
+  },
+  {
+    "instruction": "Who painted the Mona Lisa?",
+    "input": "",
+    "output": "Leonardo da Vinci painted the Mona Lisa.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Fix the grammatical errors in this sentence.",
+    "input": "She have finished her homework.",
+    "output": "She has finished her homework.",
+    "category": "grammar"
+  },
+  {
+    "instruction": "Define 'democracy'.",
+    "input": "",
+    "output": "Democracy is a system of government in which citizens choose their leaders through free elections.",
+    "category": "definition"
+  },
+  {
+    "instruction": "Find a word that means the opposite of 'happy'.",
+    "input": "",
+    "output": "An antonym of 'happy' is 'sad'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "How many colors are in a rainbow?",
+    "input": "",
+    "output": "A rainbow has seven colors.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Is the sentiment of this text positive, negative, or neutral?",
+    "input": "The customer support was rude and unhelpful.",
+    "output": "The sentiment is negative.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "What force keeps the planets in orbit around the Sun?",
+    "input": "",
+    "output": "Gravity keeps the planets in orbit around the Sun.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "What kind of thing is the following?",
+    "input": "tuna",
+    "output": "Tuna is a fish.",
+    "category": "categorize"
+  },
+  {
+    "instruction": "Translate the following sentence into French.",
+    "input": "Thank you.",
+    "output": "Merci.",
+    "category": "translation"
+  },
+  {
+    "instruction": "Give the plural of 'cactus'.",
+    "input": "",
+    "output": "The plural form of 'cactus' is 'cacti'.",
+    "category": "plural"
+  },
+  {
+    "instruction": "Who was the first person to walk on the Moon?",
+    "input": "",
+    "output": "Neil Armstrong was the first person to walk on the Moon.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Rewrite the following sentence in a more formal tone.",
+    "input": "The boss is super mad.",
+    "output": "The manager is very displeased.",
+    "category": "formal_rewrite"
+  },
+  {
+    "instruction": "What is an antonym of 'fast'?",
+    "input": "",
+    "output": "An antonym of 'fast' is 'slow'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "Give a short definition of renewable energy.",
+    "input": "",
+    "output": "Renewable energy is energy from sources that are naturally replenished, such as sunlight and wind.",
+    "category": "definition"
+  },
+  {
+    "instruction": "Convert 2 kilometers to meters.",
+    "input": "",
+    "output": "2 kilometers is 2000 meters.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "Is the sentiment of this text positive, negative, or neutral?",
+    "input": "Our new puppy makes us smile every day.",
+    "output": "The sentiment is positive.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "What rhymes with 'pen'?",
+    "input": "",
+    "output": "A word that rhymes with 'pen' is 'ten'.",
+    "category": "rhyme"
+  },
+  {
+    "instruction": "Maya had 32 flowers and gave away 5. How many flowers are left?",
+    "input": "",
+    "output": "Maya has 27 flowers left.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "Which symbol represents silicon on the periodic table?",
+    "input": "",
+    "output": "The chemical symbol for silicon is Si.",
+    "category": "chemical_symbol"
+  },
+  {
+    "instruction": "Summarize the following text in one sentence.",
+    "input": "The company released a new phone this week. It has a larger screen and a better camera, but it is more expensive than last year's model.",
+    "output": "The company's new phone has a bigger screen and better camera but costs more.",
+    "category": "summary"
+  },
+  {
+    "instruction": "Is the sentiment of this text positive, negative, or neutral?",
+    "input": "I absolutely loved this movie, it was fantastic!",
+    "output": "The sentiment is positive.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "Classify the following item into its category.",
+    "input": "penguin",
+    "output": "Penguin is a bird.",
+    "category": "categorize"
+  },
+  {
+    "instruction": "Classify the sentiment of the following sentence as positive, negative, or neutral.",
+    "input": "The bus usually comes every fifteen minutes.",
+    "output": "The sentiment is neutral.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "Rephrase the text so it sounds professional.",
+    "input": "That's not my problem.",
+    "output": "That matter falls outside my responsibilities.",
+    "category": "formal_rewrite"
+  },
+  {
+    "instruction": "How many grams are in 8 kilograms?",
+    "input": "",
+    "output": "8 kilograms is 8000 grams.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "Translate the following sentence into French.",
+    "input": "I am a student.",
+    "output": "Je suis étudiant.",
+    "category": "translation"
+  },
+  {
+    "instruction": "What is the chemical symbol for silver?",
+    "input": "",
+    "output": "The chemical symbol for silver is Ag.",
+    "category": "chemical_symbol"
+  },
+  {
+    "instruction": "What is the past tense of 'study'?",
+    "input": "",
+    "output": "The past tense of 'study' is 'studied'.",
+    "category": "past_tense"
+  },
+  {
+    "instruction": "Summarize the following text in one sentence.",
+    "input": "A new library opened downtown with thousands of books, free computers and a children's reading room. It is open every day of the week.",
+    "output": "A new downtown library opened with books, computers and a children's room, open daily.",
+    "category": "summary"
+  },
+  {
+    "instruction": "Which symbol represents neon on the periodic table?",
+    "input": "",
+    "output": "The chemical symbol for neon is Ne.",
+    "category": "chemical_symbol"
+  },
+  {
+    "instruction": "What kind of thing is the following?",
+    "input": "trumpet",
+    "output": "Trumpet is a musical instrument.",
+    "category": "categorize"
+  },
+  {
+    "instruction": "Give a word that rhymes with 'book'.",
+    "input": "",
+    "output": "A word that rhymes with 'book' is 'cook'.",
+    "category": "rhyme"
+  },
+  {
+    "instruction": "Explain what 'continent' means in one sentence.",
+    "input": "",
+    "output": "A continent is one of the large landmasses of the Earth, such as Africa or Asia.",
+    "category": "definition"
+  },
+  {
+    "instruction": "Classify the sentiment of the following sentence as positive, negative, or neutral.",
+    "input": "The meeting is scheduled for 3 PM.",
+    "output": "The sentiment is neutral.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "What kind of thing is the following?",
+    "input": "iron",
+    "output": "Iron is a metal.",
+    "category": "categorize"
+  },
+  {
+    "instruction": "What is 250 plus 125?",
+    "input": "",
+    "output": "250 plus 125 equals 375.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "Rewrite the sentence with correct grammar.",
+    "input": "The team have won it's first match.",
+    "output": "The team has won its first match.",
+    "category": "grammar"
+  },
+  {
+    "instruction": "Make this sentence more formal.",
+    "input": "No way we can finish today.",
+    "output": "It will not be possible to finish today.",
+    "category": "formal_rewrite"
+  },
+  {
+    "instruction": "Explain what 'climate' means in one sentence.",
+    "input": "",
+    "output": "Climate is the average weather conditions in a region over a long period of time.",
+    "category": "definition"
+  },
+  {
+    "instruction": "What is the main gas in the Earth's atmosphere?",
+    "input": "",
+    "output": "Nitrogen is the main gas in the Earth's atmosphere.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "What is an antonym of 'boring'?",
+    "input": "",
+    "output": "An antonym of 'boring' is 'exciting'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "What is the capital of Belgium?",
+    "input": "",
+    "output": "The capital of Belgium is Brussels.",
+    "category": "capital"
+  },
+  {
+    "instruction": "Categorize this word.",
+    "input": "dolphin",
+    "output": "Dolphin is a mammal.",
+    "category": "categorize"
+  },
+  {
+    "instruction": "Use the word 'library' in a sentence.",
+    "input": "",
+    "output": "I borrowed three novels from the library.",
+    "category": "use_in_sentence"
+  },
+  {
+    "instruction": "What is the plural form of 'bus'?",
+    "input": "",
+    "output": "The plural form of 'bus' is 'buses'.",
+    "category": "plural"
+  },
+  {
+    "instruction": "Rewrite the sentence with correct grammar.",
+    "input": "The childrens are playing outside.",
+    "output": "The children are playing outside.",
+    "category": "grammar"
+  },
+  {
+    "instruction": "Write a sentence using the word 'discover'.",
+    "input": "",
+    "output": "Scientists hope to discover new planets with the telescope.",
+    "category": "use_in_sentence"
+  },
+  {
+    "instruction": "Give a synonym for 'answer'.",
+    "input": "",
+    "output": "A synonym for 'answer' is 'reply'.",
+    "category": "synonym"
+  },
+  {
+    "instruction": "Fix the grammatical errors in this sentence.",
+    "input": "Neither of them are coming.",
+    "output": "Neither of them is coming.",
+    "category": "grammar"
+  },
+  {
+    "instruction": "Use the word 'mountain' in a sentence.",
+    "input": "",
+    "output": "They climbed the mountain to watch the sunrise.",
+    "category": "use_in_sentence"
+  },
+  {
+    "instruction": "What is the capital of Russia?",
+    "input": "",
+    "output": "The capital of Russia is Moscow.",
+    "category": "capital"
+  },
+  {
+    "instruction": "Which city is the capital of Sweden?",
+    "input": "",
+    "output": "The capital of Sweden is Stockholm.",
+    "category": "capital"
+  },
+  {
+    "instruction": "Give a synonym for 'scared'.",
+    "input": "",
+    "output": "A synonym for 'scared' is 'afraid'.",
+    "category": "synonym"
+  },
+  {
+    "instruction": "Briefly summarize the text below.",
+    "input": "Electric cars produce no exhaust emissions and are cheaper to run, but they can take longer to refuel than petrol cars.",
+    "output": "Electric cars are cleaner and cheaper to run but slower to recharge.",
+    "category": "summary"
+  },
+  {
+    "instruction": "Turn this sentence into a question.",
+    "input": "The store closes at nine.",
+    "output": "Does the store close at nine?",
+    "category": "make_question"
+  },
+  {
+    "instruction": "Translate this into Spanish.",
+    "input": "The book is on the table.",
+    "output": "El libro está sobre la mesa.",
+    "category": "translation"
+  },
+  {
+    "instruction": "Translate the following sentence into French.",
+    "input": "I have two sisters.",
+    "output": "J'ai deux sœurs.",
+    "category": "translation"
+  },
+  {
+    "instruction": "Fix the grammatical errors in this sentence.",
+    "input": "Its a beautiful day outside.",
+    "output": "It's a beautiful day outside.",
+    "category": "grammar"
+  },
+  {
+    "instruction": "Change this sentence to the passive voice.",
+    "input": "The teacher graded the exams.",
+    "output": "The exams were graded by the teacher.",
+    "category": "passive_voice"
+  },
+  {
+    "instruction": "Suggest a word with the same meaning as 'journey'.",
+    "input": "",
+    "output": "A synonym for 'journey' is 'trip'.",
+    "category": "synonym"
+  },
+  {
+    "instruction": "Provide an antonym for the following word.",
+    "input": "generous",
+    "output": "An antonym of 'generous' is 'stingy'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "What is the meaning of 'mammal'?",
+    "input": "",
+    "output": "A mammal is a warm-blooded animal that has hair and feeds its young with milk.",
+    "category": "definition"
+  },
+  {
+    "instruction": "Turn this sentence into a question.",
+    "input": "The dog is hungry.",
+    "output": "Is the dog hungry?",
+    "category": "make_question"
+  },
+  {
+    "instruction": "Suggest a word with the same meaning as 'quick'.",
+    "input": "",
+    "output": "A synonym for 'quick' is 'rapid'.",
+    "category": "synonym"
+  },
+  {
+    "instruction": "Categorize this word.",
+    "input": "tulip",
+    "output": "Tulip is a flower.",
+    "category": "categorize"
+  },
+  {
+    "instruction": "How many meters are in 0.8 kilometers?",
+    "input": "",
+    "output": "0.8 kilometers is 800 meters.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "Classify the sentiment of the following sentence as positive, negative, or neutral.",
+    "input": "I'm proud of how much my students have improved.",
+    "output": "The sentiment is positive.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "Explain what 'algorithm' means in one sentence.",
+    "input": "",
+    "output": "An algorithm is a step-by-step set of instructions for solving a problem or completing a task.",
+    "category": "definition"
+  },
+  {
+    "instruction": "Translate this into Spanish.",
+    "input": "Happy birthday!",
+    "output": "¡Feliz cumpleaños!",
+    "category": "translation"
+  },
+  {
+    "instruction": "Fix the grammatical errors in this sentence.",
+    "input": "Me and him went to the park.",
+    "output": "He and I went to the park.",
+    "category": "grammar"
+  },
+  {
+    "instruction": "What is the process of a caterpillar turning into a butterfly called?",
+    "input": "",
+    "output": "It is called metamorphosis.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "What is the past tense of 'speak'?",
+    "input": "",
+    "output": "The past tense of 'speak' is 'spoke'.",
+    "category": "past_tense"
+  },
+  {
+    "instruction": "Provide an antonym for the following word.",
+    "input": "include",
+    "output": "An antonym of 'include' is 'exclude'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "Give the chemical symbol of nitrogen.",
+    "input": "",
+    "output": "The chemical symbol for nitrogen is N.",
+    "category": "chemical_symbol"
+  },
+  {
+    "instruction": "Translate the following sentence into Spanish.",
+    "input": "Good morning.",
+    "output": "Buenos días.",
+    "category": "translation"
+  },
+  {
+    "instruction": "What is the capital of Nigeria?",
+    "input": "",
+    "output": "The capital of Nigeria is Abuja.",
+    "category": "capital"
+  },
+  {
+    "instruction": "Classify the following item into its category.",
+    "input": "bat",
+    "output": "Bat is a mammal.",
+    "category": "categorize"
+  },
+  {
+    "instruction": "Provide an antonym for the following word.",
+    "input": "ascend",
+    "output": "An antonym of 'ascend' is 'descend'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "Explain what 'inflation' means in one sentence.",
+    "input": "",
+    "output": "Inflation is the general rise in prices over time, which reduces the purchasing power of money.",
+    "category": "definition"
+  },
+  {
+    "instruction": "What is the fastest land animal?",
+    "input": "",
+    "output": "The cheetah is the fastest land animal.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "What is an antonym of 'rich'?",
+    "input": "",
+    "output": "An antonym of 'rich' is 'poor'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "What gas do plants absorb from the air?",
+    "input": "",
+    "output": "Plants absorb carbon dioxide from the air.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Find a rhyme for 'cake'.",
+    "input": "",
+    "output": "A word that rhymes with 'cake' is 'lake'.",
+    "category": "rhyme"
+  },
+  {
+    "instruction": "Sam had 18 stickers and gave away 3. How many stickers are left?",
+    "input": "",
+    "output": "Sam has 15 stickers left.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "Suggest a word with the same meaning as 'famous'.",
+    "input": "",
+    "output": "A synonym for 'famous' is 'renowned'.",
+    "category": "synonym"
+  },
+  {
+    "instruction": "Which symbol represents chlorine on the periodic table?",
+    "input": "",
+    "output": "The chemical symbol for chlorine is Cl.",
+    "category": "chemical_symbol"
+  },
+  {
+    "instruction": "Rewrite the following sentence in passive voice.",
+    "input": "Shakespeare wrote Hamlet.",
+    "output": "Hamlet was written by Shakespeare.",
+    "category": "passive_voice"
+  },
+  {
+    "instruction": "Rewrite the following sentence in passive voice.",
+    "input": "The gardener planted roses.",
+    "output": "Roses were planted by the gardener.",
+    "category": "passive_voice"
+  },
+  {
+    "instruction": "How many minutes are in 3 hours?",
+    "input": "",
+    "output": "3 hours is 180 minutes.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "Which symbol represents lead on the periodic table?",
+    "input": "",
+    "output": "The chemical symbol for lead is Pb.",
+    "category": "chemical_symbol"
+  },
+  {
+    "instruction": "What do bees make?",
+    "input": "",
+    "output": "Bees make honey and beeswax.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Find a word that means the opposite of 'temporary'.",
+    "input": "",
+    "output": "An antonym of 'temporary' is 'permanent'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "Find a rhyme for 'blue'.",
+    "input": "",
+    "output": "A word that rhymes with 'blue' is 'shoe'.",
+    "category": "rhyme"
+  },
+  {
+    "instruction": "What is the speed of light approximately?",
+    "input": "",
+    "output": "The speed of light is approximately 300,000 kilometers per second.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "There are 7 boxes with 10 apples in each box. How many apples are there in total?",
+    "input": "",
+    "output": "There are 70 apples in total.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "Define 'economy'.",
+    "input": "",
+    "output": "An economy is the system by which a country produces, distributes and consumes goods and services.",
+    "category": "definition"
+  },
+  {
+    "instruction": "Yusuf shares 24 cookies equally among 3 friends. How many cookies does each friend get?",
+    "input": "",
+    "output": "Each friend gets 8 cookies.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "Convert 0.25 kilograms to grams.",
+    "input": "",
+    "output": "0.25 kilograms is 250 grams.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "Translate the following sentence into Spanish.",
+    "input": "I speak a little Spanish.",
+    "output": "Hablo un poco de español.",
+    "category": "translation"
+  },
+  {
+    "instruction": "Which symbol represents iodine on the periodic table?",
+    "input": "",
+    "output": "The chemical symbol for iodine is I.",
+    "category": "chemical_symbol"
+  },
+  {
+    "instruction": "Nora shares 16 apples equally among 8 friends. How many apples does each friend get?",
+    "input": "",
+    "output": "Each friend gets 2 apples.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "Give a short definition of glacier.",
+    "input": "",
+    "output": "A glacier is a large, slow-moving mass of ice formed from compacted snow.",
+    "category": "definition"
+  },
+  {
+    "instruction": "Define 'tokenizer'.",
+    "input": "",
+    "output": "A tokenizer is a tool that splits text into smaller units called tokens for a language model to process.",
+    "category": "definition"
+  },
+  {
+    "instruction": "Give a short definition of vaccine.",
+    "input": "",
+    "output": "A vaccine is a substance that trains the immune system to recognise and fight a specific disease.",
+    "category": "definition"
+  },
+  {
+    "instruction": "How many weeks are in a year?",
+    "input": "",
+    "output": "There are 52 weeks in a year.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Find a word that means the opposite of 'young'.",
+    "input": "",
+    "output": "An antonym of 'young' is 'old'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "What is the chemical formula for water?",
+    "input": "",
+    "output": "The chemical formula for water is H2O.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Turn this sentence into a question.",
+    "input": "He went to the gym.",
+    "output": "Did he go to the gym?",
+    "category": "make_question"
+  },
+  {
+    "instruction": "There are 5 boxes with 8 cookies in each box. How many cookies are there in total?",
+    "input": "",
+    "output": "There are 40 cookies in total.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "Convert the sentence from active to passive voice.",
+    "input": "The audience applauded the singer.",
+    "output": "The singer was applauded by the audience.",
+    "category": "passive_voice"
+  },
+  {
+    "instruction": "Which animal is known as the King of the Jungle?",
+    "input": "",
+    "output": "The lion is known as the King of the Jungle.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "What is a synonym of 'small'?",
+    "input": "",
+    "output": "A synonym for 'small' is 'tiny'.",
+    "category": "synonym"
+  },
+  {
+    "instruction": "Define 'galaxy'.",
+    "input": "",
+    "output": "A galaxy is a huge system of stars, gas and dust held together by gravity.",
+    "category": "definition"
+  },
+  {
+    "instruction": "Name the capital city of Poland.",
+    "input": "",
+    "output": "The capital of Poland is Warsaw.",
+    "category": "capital"
+  },
+  {
+    "instruction": "What is the largest mammal?",
+    "input": "",
+    "output": "The blue whale is the largest mammal.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Who developed the theory of relativity?",
+    "input": "",
+    "output": "Albert Einstein developed the theory of relativity.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Which city is the capital of Hungary?",
+    "input": "",
+    "output": "The capital of Hungary is Budapest.",
+    "category": "capital"
+  },
+  {
+    "instruction": "Use the word 'patient' in a sentence.",
+    "input": "",
+    "output": "Good teachers are patient with their students.",
+    "category": "use_in_sentence"
+  },
+  {
+    "instruction": "Give the simple past form of 'buy'.",
+    "input": "",
+    "output": "The past tense of 'buy' is 'bought'.",
+    "category": "past_tense"
+  },
+  {
+    "instruction": "Find a rhyme for 'bear'.",
+    "input": "",
+    "output": "A word that rhymes with 'bear' is 'chair'.",
+    "category": "rhyme"
+  },
+  {
+    "instruction": "Explain what 'photosynthesis' means in one sentence.",
+    "input": "",
+    "output": "Photosynthesis is the process by which plants use sunlight, water and carbon dioxide to make glucose and release oxygen.",
+    "category": "definition"
+  },
+  {
+    "instruction": "What do you call a baby dog?",
+    "input": "",
+    "output": "A baby dog is called a puppy.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "What is 15 plus 27?",
+    "input": "",
+    "output": "15 plus 27 equals 42.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "Give a synonym for 'finish'.",
+    "input": "",
+    "output": "A synonym for 'finish' is 'complete'.",
+    "category": "synonym"
+  },
+  {
+    "instruction": "Name the capital city of Thailand.",
+    "input": "",
+    "output": "The capital of Thailand is Bangkok.",
+    "category": "capital"
+  },
+  {
+    "instruction": "Determine whether the following review is positive, negative, or neutral.",
+    "input": "The meeting room has a projector.",
+    "output": "The sentiment is neutral.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "Translate the following sentence into Spanish.",
+    "input": "How are you?",
+    "output": "¿Cómo estás?",
+    "category": "translation"
+  },
+  {
+    "instruction": "Rephrase the text so it sounds professional.",
+    "input": "The meeting got pushed to tomorrow.",
+    "output": "The meeting has been postponed until tomorrow.",
+    "category": "formal_rewrite"
+  },
+  {
+    "instruction": "Define 'molecule'.",
+    "input": "",
+    "output": "A molecule is a group of two or more atoms bonded together.",
+    "category": "definition"
+  },
+  {
+    "instruction": "Change this sentence to the passive voice.",
+    "input": "The mechanic repaired the engine.",
+    "output": "The engine was repaired by the mechanic.",
+    "category": "passive_voice"
+  },
+  {
+    "instruction": "What is the plural form of 'leaf'?",
+    "input": "",
+    "output": "The plural form of 'leaf' is 'leaves'.",
+    "category": "plural"
+  },
+  {
+    "instruction": "Write a one-sentence summary of this passage.",
+    "input": "Lina planted tomatoes, peppers and herbs in her garden. She watered them every morning, and by summer she had more vegetables than she could eat.",
+    "output": "Lina's well-watered garden produced more vegetables than she could eat.",
+    "category": "summary"
+  },
+  {
+    "instruction": "What is the chemical symbol for copper?",
+    "input": "",
+    "output": "The chemical symbol for copper is Cu.",
+    "category": "chemical_symbol"
+  },
+  {
+    "instruction": "What is 20°C in Fahrenheit?",
+    "input": "",
+    "output": "20 degrees Celsius is 68 degrees Fahrenheit.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "Briefly summarize the text below.",
+    "input": "Omar wanted to learn the guitar. He practised for twenty minutes every day, and after six months he played his first song at a family party.",
+    "output": "After six months of daily practice, Omar played his first guitar song at a family party.",
+    "category": "summary"
+  },
+  {
+    "instruction": "How many hours is 120 minutes?",
+    "input": "",
+    "output": "120 minutes is 2 hours.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "Define 'noun'.",
+    "input": "",
+    "output": "A noun is a word that names a person, place, thing or idea.",
+    "category": "definition"
+  },
+  {
+    "instruction": "Translate this into French.",
+    "input": "I don't understand.",
+    "output": "Je ne comprends pas.",
+    "category": "translation"
+  },
+  {
+    "instruction": "Is the sentiment of this text positive, negative, or neutral?",
+    "input": "I waited two hours and the doctor never came.",
+    "output": "The sentiment is negative.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "Classify the following item into its category.",
+    "input": "parrot",
+    "output": "Parrot is a bird.",
+    "category": "categorize"
+  },
+  {
+    "instruction": "Name the capital city of Turkey.",
+    "input": "",
+    "output": "The capital of Turkey is Ankara.",
+    "category": "capital"
+  },
+  {
+    "instruction": "How many days are in a leap year?",
+    "input": "",
+    "output": "A leap year has 366 days.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Provide an antonym for the following word.",
+    "input": "brave",
+    "output": "An antonym of 'brave' is 'cowardly'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "Determine whether the following review is positive, negative, or neutral.",
+    "input": "The train departs from platform four.",
+    "output": "The sentiment is neutral.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "What is the currency of Japan?",
+    "input": "",
+    "output": "The currency of Japan is the yen.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Fix the grammatical errors in this sentence.",
+    "input": "He is a honest man.",
+    "output": "He is an honest man.",
+    "category": "grammar"
+  },
+  {
+    "instruction": "How many hours are in a day?",
+    "input": "",
+    "output": "There are 24 hours in a day.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "What is the square root of 81?",
+    "input": "",
+    "output": "The square root of 81 is 9.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "What is the capital letter form of the Greek letter pi?",
+    "input": "",
+    "output": "The capital form of pi is Π.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Is the sentiment of this text positive, negative, or neutral?",
+    "input": "I hate waiting in long lines.",
+    "output": "The sentiment is negative.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "Convert the verb 'fly' to its past tense.",
+    "input": "",
+    "output": "The past tense of 'fly' is 'flew'.",
+    "category": "past_tense"
+  },
+  {
+    "instruction": "Change this sentence to the passive voice.",
+    "input": "A famous architect designed the museum.",
+    "output": "The museum was designed by a famous architect.",
+    "category": "passive_voice"
+  },
+  {
+    "instruction": "Omar had 33 cookies and gave away 15. How many cookies are left?",
+    "input": "",
+    "output": "Omar has 18 cookies left.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "Rephrase the text so it sounds professional.",
+    "input": "I dunno the answer.",
+    "output": "I am not certain of the answer.",
+    "category": "formal_rewrite"
+  },
+  {
+    "instruction": "What is the closest star to Earth?",
+    "input": "",
+    "output": "The Sun is the closest star to Earth.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "How many bones are in the adult human body?",
+    "input": "",
+    "output": "The adult human body has 206 bones.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Write a sentence using the word 'rainbow'.",
+    "input": "",
+    "output": "A bright rainbow appeared after the storm.",
+    "category": "use_in_sentence"
+  },
+  {
+    "instruction": "Rewrite the statement as a question.",
+    "input": "The window is open.",
+    "output": "Is the window open?",
+    "category": "make_question"
+  },
+  {
+    "instruction": "Write the plural of the noun 'baby'.",
+    "input": "",
+    "output": "The plural form of 'baby' is 'babies'.",
+    "category": "plural"
+  },
+  {
+    "instruction": "What rhymes with 'dog'?",
+    "input": "",
+    "output": "A word that rhymes with 'dog' is 'frog'.",
+    "category": "rhyme"
+  },
+  {
+    "instruction": "How many hours is 45 minutes?",
+    "input": "",
+    "output": "45 minutes is 0.75 hours.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "What is the boiling point of water at sea level in Celsius?",
+    "input": "",
+    "output": "Water boils at 100 degrees Celsius at sea level.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Which city is the capital of Netherlands?",
+    "input": "",
+    "output": "The capital of Netherlands is Amsterdam.",
+    "category": "capital"
+  },
+  {
+    "instruction": "Convert 2 hours to minutes.",
+    "input": "",
+    "output": "2 hours is 120 minutes.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "Which symbol represents potassium on the periodic table?",
+    "input": "",
+    "output": "The chemical symbol for potassium is K.",
+    "category": "chemical_symbol"
+  },
+  {
+    "instruction": "Convert the verb 'begin' to its past tense.",
+    "input": "",
+    "output": "The past tense of 'begin' is 'began'.",
+    "category": "past_tense"
+  },
+  {
+    "instruction": "Is the sentiment of this text positive, negative, or neutral?",
+    "input": "The library is next to the post office.",
+    "output": "The sentiment is neutral.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "What is the capital of Spain?",
+    "input": "",
+    "output": "The capital of Spain is Madrid.",
+    "category": "capital"
+  },
+  {
+    "instruction": "Convert the verb 'sing' to its past tense.",
+    "input": "",
+    "output": "The past tense of 'sing' is 'sang'.",
+    "category": "past_tense"
+  },
+  {
+    "instruction": "What is an antonym of 'above'?",
+    "input": "",
+    "output": "An antonym of 'above' is 'below'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "Write the plural of the noun 'goose'.",
+    "input": "",
+    "output": "The plural form of 'goose' is 'geese'.",
+    "category": "plural"
+  },
+  {
+    "instruction": "Rewrite the sentence with correct grammar.",
+    "input": "Your the best friend I have.",
+    "output": "You're the best friend I have.",
+    "category": "grammar"
+  },
+  {
+    "instruction": "Provide an antonym for the following word.",
+    "input": "wide",
+    "output": "An antonym of 'wide' is 'narrow'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "Give the plural of 'sheep'.",
+    "input": "",
+    "output": "The plural form of 'sheep' is 'sheep'.",
+    "category": "plural"
+  },
+  {
+    "instruction": "What is a synonym of 'begin'?",
+    "input": "",
+    "output": "A synonym for 'begin' is 'start'.",
+    "category": "synonym"
+  },
+  {
+    "instruction": "Provide an antonym for the following word.",
+    "input": "smooth",
+    "output": "An antonym of 'smooth' is 'rough'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "Categorize this word.",
+    "input": "eagle",
+    "output": "Eagle is a bird.",
+    "category": "categorize"
+  },
+  {
+    "instruction": "What is the chemical symbol for sodium?",
+    "input": "",
+    "output": "The chemical symbol for sodium is Na.",
+    "category": "chemical_symbol"
+  },
+  {
+    "instruction": "Translate this into Spanish.",
+    "input": "What time is it?",
+    "output": "¿Qué hora es?",
+    "category": "translation"
+  },
+  {
+    "instruction": "Write a sentence using the word 'quickly'.",
+    "input": "",
+    "output": "He quickly finished his breakfast and ran to the bus.",
+    "category": "use_in_sentence"
+  },
+  {
+    "instruction": "What is the chemical symbol for zinc?",
+    "input": "",
+    "output": "The chemical symbol for zinc is Zn.",
+    "category": "chemical_symbol"
+  },
+  {
+    "instruction": "Fix the grammatical errors in this sentence.",
+    "input": "Their going to the beach tomorrow.",
+    "output": "They're going to the beach tomorrow.",
+    "category": "grammar"
+  },
+  {
+    "instruction": "Define 'oxygen'.",
+    "input": "",
+    "output": "Oxygen is a colourless gas that humans and most animals need to breathe.",
+    "category": "definition"
+  },
+  {
+    "instruction": "What do you call a baby cat?",
+    "input": "",
+    "output": "A baby cat is called a kitten.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Convert the verb 'forget' to its past tense.",
+    "input": "",
+    "output": "The past tense of 'forget' is 'forgot'.",
+    "category": "past_tense"
+  },
+  {
+    "instruction": "What is an antonym of 'ancient'?",
+    "input": "",
+    "output": "An antonym of 'ancient' is 'modern'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "Determine whether the following review is positive, negative, or neutral.",
+    "input": "The view from the mountain was breathtaking.",
+    "output": "The sentiment is positive.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "How many hours are in 3 days?",
+    "input": "",
+    "output": "There are 72 hours in 3 days.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "Convert the verb 'throw' to its past tense.",
+    "input": "",
+    "output": "The past tense of 'throw' is 'threw'.",
+    "category": "past_tense"
+  },
+  {
+    "instruction": "Give a short definition of fine-tuning.",
+    "input": "",
+    "output": "Fine-tuning is the process of further training a pretrained model on a smaller, task-specific dataset.",
+    "category": "definition"
+  },
+  {
+    "instruction": "Briefly summarize the text below.",
+    "input": "Scientists observed that the glacier has shrunk by thirty percent over the last fifty years. They believe rising temperatures are the main cause.",
+    "output": "The glacier has shrunk by thirty percent in fifty years, mainly due to rising temperatures.",
+    "category": "summary"
+  },
+  {
+    "instruction": "Write a one-sentence summary of this passage.",
+    "input": "Recycling paper saves trees, reduces energy use and cuts the amount of waste sent to landfills.",
+    "output": "Recycling paper saves trees and energy and reduces landfill waste.",
+    "category": "summary"
+  },
+  {
+    "instruction": "Change this sentence to the passive voice.",
+    "input": "The farmer milks the cows every morning.",
+    "output": "The cows are milked by the farmer every morning.",
+    "category": "passive_voice"
+  },
+  {
+    "instruction": "Rewrite the following sentence in a more formal tone.",
+    "input": "Gimme a call when you're free.",
+    "output": "Please call me when you are available.",
+    "category": "formal_rewrite"
+  },
+  {
+    "instruction": "Give a word that rhymes with 'moon'.",
+    "input": "",
+    "output": "A word that rhymes with 'moon' is 'spoon'.",
+    "category": "rhyme"
+  },
+  {
+    "instruction": "Provide an antonym for the following word.",
+    "input": "wet",
+    "output": "An antonym of 'wet' is 'dry'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "Convert 4.5 liters to milliliters.",
+    "input": "",
+    "output": "4.5 liters is 4500 milliliters.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "What is the largest desert in the world?",
+    "input": "",
+    "output": "The largest desert in the world is the Antarctic Desert; the largest hot desert is the Sahara.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Give the simple past form of 'ride'.",
+    "input": "",
+    "output": "The past tense of 'ride' is 'rode'.",
+    "category": "past_tense"
+  },
+  {
+    "instruction": "Rewrite the following sentence in passive voice.",
+    "input": "The editor reviewed the article.",
+    "output": "The article was reviewed by the editor.",
+    "category": "passive_voice"
+  },
+  {
+    "instruction": "What does CPU stand for?",
+    "input": "",
+    "output": "CPU stands for central processing unit.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Translate the following sentence into Spanish.",
+    "input": "The sky is blue.",
+    "output": "El cielo es azul.",
+    "category": "translation"
+  },
+  {
+    "instruction": "How many hours are in 7 days?",
+    "input": "",
+    "output": "There are 168 hours in 7 days.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "Write the plural of the noun 'wolf'.",
+    "input": "",
+    "output": "The plural form of 'wolf' is 'wolves'.",
+    "category": "plural"
+  },
+  {
+    "instruction": "Omar has 18 stickers and buys 5 more. How many stickers does Omar have now?",
+    "input": "",
+    "output": "Omar has 23 stickers now.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "Rewrite the following sentence in passive voice.",
+    "input": "The storm destroyed the bridge.",
+    "output": "The bridge was destroyed by the storm.",
+    "category": "passive_voice"
+  },
+  {
+    "instruction": "Is the sentiment of this text positive, negative, or neutral?",
+    "input": "Thank you for the lovely dinner, it was perfect.",
+    "output": "The sentiment is positive.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "Convert the verb 'swim' to its past tense.",
+    "input": "",
+    "output": "The past tense of 'swim' is 'swam'.",
+    "category": "past_tense"
+  },
+  {
+    "instruction": "Give the simple past form of 'eat'.",
+    "input": "",
+    "output": "The past tense of 'eat' is 'ate'.",
+    "category": "past_tense"
+  },
+  {
+    "instruction": "Categorize this word.",
+    "input": "shark",
+    "output": "Shark is a fish.",
+    "category": "categorize"
+  },
+  {
+    "instruction": "Convert the following statement into a yes/no question.",
+    "input": "You finished your homework.",
+    "output": "Did you finish your homework?",
+    "category": "make_question"
+  },
+  {
+    "instruction": "Translate the following sentence into Spanish.",
+    "input": "See you tomorrow.",
+    "output": "Hasta mañana.",
+    "category": "translation"
+  },
+  {
+    "instruction": "What organ pumps blood through the body?",
+    "input": "",
+    "output": "The heart pumps blood through the body.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "What layer of the atmosphere protects us from ultraviolet rays?",
+    "input": "",
+    "output": "The ozone layer protects us from ultraviolet rays.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Suggest a word with the same meaning as 'correct'.",
+    "input": "",
+    "output": "A synonym for 'correct' is 'accurate'.",
+    "category": "synonym"
+  },
+  {
+    "instruction": "What is the chemical symbol for magnesium?",
+    "input": "",
+    "output": "The chemical symbol for magnesium is Mg.",
+    "category": "chemical_symbol"
+  },
+  {
+    "instruction": "How many meters is 75 centimeters?",
+    "input": "",
+    "output": "75 centimeters is 0.75 meters.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "What is 25 times 4?",
+    "input": "",
+    "output": "25 times 4 equals 100.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "Rewrite the sentence with correct grammar.",
+    "input": "The informations was useful.",
+    "output": "The information was useful.",
+    "category": "grammar"
+  },
+  {
+    "instruction": "Give the simple past form of 'teach'.",
+    "input": "",
+    "output": "The past tense of 'teach' is 'taught'.",
+    "category": "past_tense"
+  },
+  {
+    "instruction": "How many minutes are in an hour?",
+    "input": "",
+    "output": "There are 60 minutes in an hour.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Convert the sentence from active to passive voice.",
+    "input": "The children painted the fence.",
+    "output": "The fence was painted by the children.",
+    "category": "passive_voice"
+  },
+  {
+    "instruction": "Write a one-sentence summary of this passage.",
+    "input": "The museum's new exhibition features ancient Egyptian artefacts, including jewellery, tools and a mummy. It runs until the end of the year.",
+    "output": "The museum is showing ancient Egyptian artefacts until the end of the year.",
+    "category": "summary"
+  },
+  {
+    "instruction": "Find a rhyme for 'light'.",
+    "input": "",
+    "output": "A word that rhymes with 'light' is 'night'.",
+    "category": "rhyme"
+  },
+  {
+    "instruction": "Turn this sentence into a question.",
+    "input": "The train has left.",
+    "output": "Has the train left?",
+    "category": "make_question"
+  },
+  {
+    "instruction": "What is the meaning of 'migration'?",
+    "input": "",
+    "output": "Migration is the seasonal movement of animals from one region to another.",
+    "category": "definition"
+  },
+  {
+    "instruction": "Create an example sentence containing 'improve'.",
+    "input": "",
+    "output": "Reading every day can improve your vocabulary.",
+    "category": "use_in_sentence"
+  },
+  {
+    "instruction": "Translate the following sentence into French.",
+    "input": "The car is red.",
+    "output": "La voiture est rouge.",
+    "category": "translation"
+  },
+  {
+    "instruction": "What is the capital of India?",
+    "input": "",
+    "output": "The capital of India is New Delhi.",
+    "category": "capital"
+  },
+  {
+    "instruction": "Give a word that rhymes with 'cat'.",
+    "input": "",
+    "output": "A word that rhymes with 'cat' is 'hat'.",
+    "category": "rhyme"
+  },
+  {
+    "instruction": "What is -10°C in Fahrenheit?",
+    "input": "",
+    "output": "-10 degrees Celsius is 14 degrees Fahrenheit.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "Which city is the capital of Brazil?",
+    "input": "",
+    "output": "The capital of Brazil is Brasília.",
+    "category": "capital"
+  },
+  {
+    "instruction": "How many grams are in 3 kilograms?",
+    "input": "",
+    "output": "3 kilograms is 3000 grams.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "Turn this sentence into a question.",
+    "input": "You like chocolate.",
+    "output": "Do you like chocolate?",
+    "category": "make_question"
+  },
+  {
+    "instruction": "Rewrite the statement as a question.",
+    "input": "They live in London.",
+    "output": "Do they live in London?",
+    "category": "make_question"
+  },
+  {
+    "instruction": "Turn this sentence into a question.",
+    "input": "They could hear the music.",
+    "output": "Could they hear the music?",
+    "category": "make_question"
+  },
+  {
+    "instruction": "Rewrite the sentence with correct grammar.",
+    "input": "They was going to the store.",
+    "output": "They were going to the store.",
+    "category": "grammar"
+  },
+  {
+    "instruction": "Give a synonym for 'funny'.",
+    "input": "",
+    "output": "A synonym for 'funny' is 'humorous'.",
+    "category": "synonym"
+  },
+  {
+    "instruction": "Name the capital city of Canada.",
+    "input": "",
+    "output": "The capital of Canada is Ottawa.",
+    "category": "capital"
+  },
+  {
+    "instruction": "Give the plural of 'ox'.",
+    "input": "",
+    "output": "The plural form of 'ox' is 'oxen'.",
+    "category": "plural"
+  },
+  {
+    "instruction": "What is the meaning of 'password'?",
+    "input": "",
+    "output": "A password is a secret string of characters used to verify a user's identity.",
+    "category": "definition"
+  },
+  {
+    "instruction": "What kind of thing is the following?",
+    "input": "butterfly",
+    "output": "Butterfly is an insect.",
+    "category": "categorize"
+  },
+  {
+    "instruction": "What is the past tense of 'draw'?",
+    "input": "",
+    "output": "The past tense of 'draw' is 'drew'.",
+    "category": "past_tense"
+  },
+  {
+    "instruction": "Briefly summarize the text below.",
+    "input": "Due to a software update, the banking app was unavailable for three hours on Sunday. The bank apologised and said all services are now working.",
+    "output": "The banking app was down for three hours on Sunday because of an update but is now working.",
+    "category": "summary"
+  },
+  {
+    "instruction": "Translate the following sentence into Spanish.",
+    "input": "The cat is black.",
+    "output": "El gato es negro.",
+    "category": "translation"
+  },
+  {
+    "instruction": "Give the simple past form of 'write'.",
+    "input": "",
+    "output": "The past tense of 'write' is 'wrote'.",
+    "category": "past_tense"
+  },
+  {
+    "instruction": "Convert 250 centimeters to meters.",
+    "input": "",
+    "output": "250 centimeters is 2.5 meters.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "Rephrase the text so it sounds professional.",
+    "input": "We need the report ASAP.",
+    "output": "We require the report as soon as possible.",
+    "category": "formal_rewrite"
+  },
+  {
+    "instruction": "How many meters are in 12 kilometers?",
+    "input": "",
+    "output": "12 kilometers is 12000 meters.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "Categorize this word.",
+    "input": "apple",
+    "output": "Apple is a fruit.",
+    "category": "categorize"
+  },
+  {
+    "instruction": "Rewrite the following sentence in a more formal tone.",
+    "input": "We messed up the order.",
+    "output": "We made an error with your order.",
+    "category": "formal_rewrite"
+  },
+  {
+    "instruction": "Classify the following item into its category.",
+    "input": "rose",
+    "output": "Rose is a flower.",
+    "category": "categorize"
+  },
+  {
+    "instruction": "Categorize this word.",
+    "input": "broccoli",
+    "output": "Broccoli is a vegetable.",
+    "category": "categorize"
+  },
+  {
+    "instruction": "What is the hardest natural substance?",
+    "input": "",
+    "output": "Diamond is the hardest natural substance.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Convert the following statement into a yes/no question.",
+    "input": "The meeting starts at ten.",
+    "output": "Does the meeting start at ten?",
+    "category": "make_question"
+  },
+  {
+    "instruction": "Classify the sentiment of the following sentence as positive, negative, or neutral.",
+    "input": "The store opens at nine in the morning.",
+    "output": "The sentiment is neutral.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "Correct the grammar in the following sentence.",
+    "input": "I has three brothers.",
+    "output": "I have three brothers.",
+    "category": "grammar"
+  },
+  {
+    "instruction": "Leo has 24 pencils and buys 3 more. How many pencils does Leo have now?",
+    "input": "",
+    "output": "Leo has 27 pencils now.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "Determine whether the following review is positive, negative, or neutral.",
+    "input": "These shoes are incredibly comfortable.",
+    "output": "The sentiment is positive.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "Convert the following statement into a yes/no question.",
+    "input": "He can swim very well.",
+    "output": "Can he swim very well?",
+    "category": "make_question"
+  },
+  {
+    "instruction": "What is the capital of Mexico?",
+    "input": "",
+    "output": "The capital of Mexico is Mexico City.",
+    "category": "capital"
+  },
+  {
+    "instruction": "Sam shares 20 books equally among 4 friends. How many books does each friend get?",
+    "input": "",
+    "output": "Each friend gets 5 books.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "Classify the sentiment of the following sentence as positive, negative, or neutral.",
+    "input": "The software keeps crashing and nobody helps.",
+    "output": "The sentiment is negative.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "Rewrite the following sentence in passive voice.",
+    "input": "The pilot landed the plane safely.",
+    "output": "The plane was landed safely by the pilot.",
+    "category": "passive_voice"
+  },
+  {
+    "instruction": "Write a one-sentence summary of this passage.",
+    "input": "Many people drink coffee in the morning because the caffeine helps them feel more alert. However, too much caffeine can cause anxiety and poor sleep.",
+    "output": "Coffee boosts alertness, but too much caffeine can cause anxiety and poor sleep.",
+    "category": "summary"
+  },
+  {
+    "instruction": "Provide an antonym for the following word.",
+    "input": "visible",
+    "output": "An antonym of 'visible' is 'invisible'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "Categorize this word.",
+    "input": "salmon",
+    "output": "Salmon is a fish.",
+    "category": "categorize"
+  },
+  {
+    "instruction": "Is the sentiment of this text positive, negative, or neutral?",
+    "input": "Tomatoes are usually red when ripe.",
+    "output": "The sentiment is neutral.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "Define 'atom'.",
+    "input": "",
+    "output": "An atom is the smallest unit of a chemical element, made of protons, neutrons and electrons.",
+    "category": "definition"
+  },
+  {
+    "instruction": "Summarize the following text in one sentence.",
+    "input": "The volunteers collected over two hundred bags of rubbish from the beach on Saturday. Local businesses donated food and drinks for the workers.",
+    "output": "Volunteers removed over two hundred bags of rubbish from the beach, supported by local businesses.",
+    "category": "summary"
+  },
+  {
+    "instruction": "Sam has 37 books and buys 15 more. How many books does Sam have now?",
+    "input": "",
+    "output": "Sam has 52 books now.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "Rewrite the following sentence in passive voice.",
+    "input": "The kids ate all the cookies.",
+    "output": "All the cookies were eaten by the kids.",
+    "category": "passive_voice"
+  },
+  {
+    "instruction": "What kind of thing is the following?",
+    "input": "snake",
+    "output": "Snake is a reptile.",
+    "category": "categorize"
+  },
+  {
+    "instruction": "Lina has 7 flowers and buys 6 more. How many flowers does Lina have now?",
+    "input": "",
+    "output": "Lina has 13 flowers now.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "Convert 30 degrees Celsius to Fahrenheit.",
+    "input": "",
+    "output": "30 degrees Celsius is 86 degrees Fahrenheit.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "Is the sentiment of this text positive, negative, or neutral?",
+    "input": "This book was boring and far too long.",
+    "output": "The sentiment is negative.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "What is the chemical symbol for argon?",
+    "input": "",
+    "output": "The chemical symbol for argon is Ar.",
+    "category": "chemical_symbol"
+  },
+  {
+    "instruction": "There are 4 boxes with 9 cards in each box. How many cards are there in total?",
+    "input": "",
+    "output": "There are 36 cards in total.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "Which part of the plant conducts photosynthesis?",
+    "input": "",
+    "output": "The leaves conduct most of a plant's photosynthesis.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Translate this into Spanish.",
+    "input": "Where is the bathroom?",
+    "output": "¿Dónde está el baño?",
+    "category": "translation"
+  },
+  {
+    "instruction": "Make this sentence more formal.",
+    "input": "The price is way too high.",
+    "output": "The price is considerably higher than expected.",
+    "category": "formal_rewrite"
+  },
+  {
+    "instruction": "Provide an antonym for the following word.",
+    "input": "heavy",
+    "output": "An antonym of 'heavy' is 'light'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "What rhymes with 'tree'?",
+    "input": "",
+    "output": "A word that rhymes with 'tree' is 'bee'.",
+    "category": "rhyme"
+  },
+  {
+    "instruction": "Which symbol represents lithium on the periodic table?",
+    "input": "",
+    "output": "The chemical symbol for lithium is Li.",
+    "category": "chemical_symbol"
+  },
+  {
+    "instruction": "There are 6 boxes with 7 cards in each box. How many cards are there in total?",
+    "input": "",
+    "output": "There are 42 cards in total.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "Give a synonym for 'strange'.",
+    "input": "",
+    "output": "A synonym for 'strange' is 'unusual'.",
+    "category": "synonym"
+  },
+  {
+    "instruction": "Find a rhyme for 'fly'.",
+    "input": "",
+    "output": "A word that rhymes with 'fly' is 'sky'.",
+    "category": "rhyme"
+  },
+  {
+    "instruction": "Give a short definition of budget.",
+    "input": "",
+    "output": "A budget is a plan that estimates income and expenses over a period of time.",
+    "category": "definition"
+  },
+  {
+    "instruction": "Karim had 28 cookies and gave away 12. How many cookies are left?",
+    "input": "",
+    "output": "Karim has 16 cookies left.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "What is the meaning of 'simile'?",
+    "input": "",
+    "output": "A simile is a comparison using 'like' or 'as', such as 'as brave as a lion'.",
+    "category": "definition"
+  },
+  {
+    "instruction": "Translate the following sentence into Spanish.",
+    "input": "I like to read books.",
+    "output": "Me gusta leer libros.",
+    "category": "translation"
+  },
+  {
+    "instruction": "What are the three states of matter?",
+    "input": "",
+    "output": "The three common states of matter are solid, liquid and gas.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "How many milliliters are in 6 liters?",
+    "input": "",
+    "output": "6 liters is 6000 milliliters.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "What is the past tense of 'drive'?",
+    "input": "",
+    "output": "The past tense of 'drive' is 'drove'.",
+    "category": "past_tense"
+  },
+  {
+    "instruction": "Suggest a word with the same meaning as 'angry'.",
+    "input": "",
+    "output": "A synonym for 'angry' is 'furious'.",
+    "category": "synonym"
+  },
+  {
+    "instruction": "What rhymes with 'bell'?",
+    "input": "",
+    "output": "A word that rhymes with 'bell' is 'shell'.",
+    "category": "rhyme"
+  },
+  {
+    "instruction": "Provide an antonym for the word 'question'.",
+    "input": "",
+    "output": "An antonym of 'question' is 'answer'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "Rephrase the text so it sounds professional.",
+    "input": "Check out the attached doc.",
+    "output": "Please review the attached document.",
+    "category": "formal_rewrite"
+  },
+  {
+    "instruction": "Rewrite the following sentence in a more formal tone.",
+    "input": "Can you fix this bug real quick?",
+    "output": "Could you please resolve this bug at your earliest convenience?",
+    "category": "formal_rewrite"
+  },
+  {
+    "instruction": "What is the chemical symbol for nickel?",
+    "input": "",
+    "output": "The chemical symbol for nickel is Ni.",
+    "category": "chemical_symbol"
+  },
+  {
+    "instruction": "Translate this into French.",
+    "input": "I am tired.",
+    "output": "Je suis fatigué.",
+    "category": "translation"
+  },
+  {
+    "instruction": "Suggest a word with the same meaning as 'wealthy'.",
+    "input": "",
+    "output": "A synonym for 'wealthy' is 'rich'.",
+    "category": "synonym"
+  },
+  {
+    "instruction": "Convert the verb 'bring' to its past tense.",
+    "input": "",
+    "output": "The past tense of 'bring' is 'brought'.",
+    "category": "past_tense"
+  },
+  {
+    "instruction": "Is the sentiment of this text positive, negative, or neutral?",
+    "input": "The service was slow and the food was cold.",
+    "output": "The sentiment is negative.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "Rewrite the sentence with correct grammar.",
+    "input": "She is more taller than her sister.",
+    "output": "She is taller than her sister.",
+    "category": "grammar"
+  },
+  {
+    "instruction": "What is the meaning of 'habitat'?",
+    "input": "",
+    "output": "A habitat is the natural environment where a plant or animal lives.",
+    "category": "definition"
+  },
+  {
+    "instruction": "What is the plural form of 'hero'?",
+    "input": "",
+    "output": "The plural form of 'hero' is 'heroes'.",
+    "category": "plural"
+  },
+  {
+    "instruction": "Give the simple past form of 'choose'.",
+    "input": "",
+    "output": "The past tense of 'choose' is 'chose'.",
+    "category": "past_tense"
+  },
+  {
+    "instruction": "Name the capital city of Morocco.",
+    "input": "",
+    "output": "The capital of Morocco is Rabat.",
+    "category": "capital"
+  },
+  {
+    "instruction": "Is the sentiment of this text positive, negative, or neutral?",
+    "input": "The hotel room was dirty and noisy.",
+    "output": "The sentiment is negative.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "Give the simple past form of 'play'.",
+    "input": "",
+    "output": "The past tense of 'play' is 'played'.",
+    "category": "past_tense"
+  },
+  {
+    "instruction": "Explain what 'friction' means in one sentence.",
+    "input": "",
+    "output": "Friction is the force that resists motion when two surfaces rub against each other.",
+    "category": "definition"
+  },
+  {
+    "instruction": "What is the primary source of energy for the Earth?",
+    "input": "",
+    "output": "The Sun is the primary source of energy for the Earth.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Explain what 'biodiversity' means in one sentence.",
+    "input": "",
+    "output": "Biodiversity is the variety of all living things in a particular area or on Earth.",
+    "category": "definition"
+  },
+  {
+    "instruction": "Suggest a word with the same meaning as 'look'.",
+    "input": "",
+    "output": "A synonym for 'look' is 'glance'.",
+    "category": "synonym"
+  },
+  {
+    "instruction": "Translate this into Spanish.",
+    "input": "I am hungry.",
+    "output": "Tengo hambre.",
+    "category": "translation"
+  },
+  {
+    "instruction": "Give the plural of 'box'.",
+    "input": "",
+    "output": "The plural form of 'box' is 'boxes'.",
+    "category": "plural"
+  },
+  {
+    "instruction": "What is the main language spoken in Brazil?",
+    "input": "",
+    "output": "The main language spoken in Brazil is Portuguese.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Translate the following sentence into French.",
+    "input": "Where is the station?",
+    "output": "Où est la gare ?",
+    "category": "translation"
+  },
+  {
+    "instruction": "Omar had 7 books and gave away 6. How many books are left?",
+    "input": "",
+    "output": "Omar has 1 books left.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "Which city is the capital of Germany?",
+    "input": "",
+    "output": "The capital of Germany is Berlin.",
+    "category": "capital"
+  },
+  {
+    "instruction": "What is 11 times 11?",
+    "input": "",
+    "output": "11 times 11 equals 121.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "Correct the grammar in the following sentence.",
+    "input": "Who's book is this?",
+    "output": "Whose book is this?",
+    "category": "grammar"
+  },
+  {
+    "instruction": "Fix the grammatical errors in this sentence.",
+    "input": "I want that you come with me.",
+    "output": "I want you to come with me.",
+    "category": "grammar"
+  },
+  {
+    "instruction": "What is a synonym of 'ill'?",
+    "input": "",
+    "output": "A synonym for 'ill' is 'sick'.",
+    "category": "synonym"
+  },
+  {
+    "instruction": "How many sides does a hexagon have?",
+    "input": "",
+    "output": "A hexagon has six sides.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Translate this into Spanish.",
+    "input": "I love my family.",
+    "output": "Quiero a mi familia.",
+    "category": "translation"
+  },
+  {
+    "instruction": "Translate this into French.",
+    "input": "Good evening.",
+    "output": "Bonsoir.",
+    "category": "translation"
+  },
+  {
+    "instruction": "What is the main ingredient in guacamole?",
+    "input": "",
+    "output": "The main ingredient in guacamole is avocado.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "What is the largest ocean on Earth?",
+    "input": "",
+    "output": "The Pacific Ocean is the largest ocean on Earth.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Give the chemical symbol of hydrogen.",
+    "input": "",
+    "output": "The chemical symbol for hydrogen is H.",
+    "category": "chemical_symbol"
+  },
+  {
+    "instruction": "Provide an antonym for the following word.",
+    "input": "full",
+    "output": "An antonym of 'full' is 'empty'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "What does DNA stand for?",
+    "input": "",
+    "output": "DNA stands for deoxyribonucleic acid.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Write the plural of the noun 'church'.",
+    "input": "",
+    "output": "The plural form of 'church' is 'churches'.",
+    "category": "plural"
+  },
+  {
+    "instruction": "Categorize this word.",
+    "input": "violin",
+    "output": "Violin is a musical instrument.",
+    "category": "categorize"
+  },
+  {
+    "instruction": "Write the plural of the noun 'city'.",
+    "input": "",
+    "output": "The plural form of 'city' is 'cities'.",
+    "category": "plural"
+  },
+  {
+    "instruction": "What is a synonym of 'big'?",
+    "input": "",
+    "output": "A synonym for 'big' is 'large'.",
+    "category": "synonym"
+  },
+  {
+    "instruction": "Classify the sentiment of the following sentence as positive, negative, or neutral.",
+    "input": "Water boils at 100 degrees Celsius at sea level.",
+    "output": "The sentiment is neutral.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "Calculate 12 multiplied by 12.",
+    "input": "",
+    "output": "12 times 12 equals 144.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "What is a synonym of 'brave'?",
+    "input": "",
+    "output": "A synonym for 'brave' is 'courageous'.",
+    "category": "synonym"
+  },
+  {
+    "instruction": "Sam shares 64 apples equally among 8 friends. How many apples does each friend get?",
+    "input": "",
+    "output": "Each friend gets 8 apples.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "Categorize this word.",
+    "input": "spinach",
+    "output": "Spinach is a vegetable.",
+    "category": "categorize"
+  },
+  {
+    "instruction": "Explain what 'metaphor' means in one sentence.",
+    "input": "",
+    "output": "A metaphor is a figure of speech that describes something by saying it is something else, such as 'time is a thief'.",
+    "category": "definition"
+  },
+  {
+    "instruction": "How many meters are in 7 kilometers?",
+    "input": "",
+    "output": "7 kilometers is 7000 meters.",
+    "category": "unit_conversion"
+  },
+  {
+    "instruction": "Write the plural of the noun 'analysis'.",
+    "input": "",
+    "output": "The plural form of 'analysis' is 'analyses'.",
+    "category": "plural"
+  },
+  {
+    "instruction": "What is 15 times 4?",
+    "input": "",
+    "output": "15 times 4 equals 60.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "Convert the following statement into a yes/no question.",
+    "input": "She has visited Japan.",
+    "output": "Has she visited Japan?",
+    "category": "make_question"
+  },
+  {
+    "instruction": "Translate this into French.",
+    "input": "Good luck!",
+    "output": "Bonne chance !",
+    "category": "translation"
+  },
+  {
+    "instruction": "Write a one-sentence summary of this passage.",
+    "input": "The school introduced a reading programme in which students read for fifteen minutes each morning. After one year, reading scores improved across all grades.",
+    "output": "A daily fifteen-minute reading programme improved reading scores in all grades.",
+    "category": "summary"
+  },
+  {
+    "instruction": "Determine whether the following review is positive, negative, or neutral.",
+    "input": "The report contains ten pages.",
+    "output": "The sentiment is neutral.",
+    "category": "sentiment"
+  },
+  {
+    "instruction": "Rephrase the text so it sounds professional.",
+    "input": "I need a break.",
+    "output": "I would like to take a short break.",
+    "category": "formal_rewrite"
+  },
+  {
+    "instruction": "Give the plural of 'phenomenon'.",
+    "input": "",
+    "output": "The plural form of 'phenomenon' is 'phenomena'.",
+    "category": "plural"
+  },
+  {
+    "instruction": "Fix the grammatical errors in this sentence.",
+    "input": "I am living here since 2010.",
+    "output": "I have been living here since 2010.",
+    "category": "grammar"
+  },
+  {
+    "instruction": "Provide an antonym for the following word.",
+    "input": "remember",
+    "output": "An antonym of 'remember' is 'forget'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "Which city is the capital of Australia?",
+    "input": "",
+    "output": "The capital of Australia is Canberra.",
+    "category": "capital"
+  },
+  {
+    "instruction": "What is 125 plus 75?",
+    "input": "",
+    "output": "125 plus 75 equals 200.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "What rhymes with 'sing'?",
+    "input": "",
+    "output": "A word that rhymes with 'sing' is 'ring'.",
+    "category": "rhyme"
+  },
+  {
+    "instruction": "Who wrote 'Romeo and Juliet'?",
+    "input": "",
+    "output": "William Shakespeare wrote 'Romeo and Juliet'.",
+    "category": "general_qa"
+  },
+  {
+    "instruction": "Create an example sentence containing 'ocean'.",
+    "input": "",
+    "output": "We swam in the warm ocean during our holiday.",
+    "category": "use_in_sentence"
+  },
+  {
+    "instruction": "Classify the following item into its category.",
+    "input": "frog",
+    "output": "Frog is an amphibian.",
+    "category": "categorize"
+  },
+  {
+    "instruction": "What is the capital of China?",
+    "input": "",
+    "output": "The capital of China is Beijing.",
+    "category": "capital"
+  },
+  {
+    "instruction": "Lina had 15 cookies and gave away 14. How many cookies are left?",
+    "input": "",
+    "output": "Lina has 1 cookies left.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "Explain what 'adjective' means in one sentence.",
+    "input": "",
+    "output": "An adjective is a word that describes or modifies a noun.",
+    "category": "definition"
+  },
+  {
+    "instruction": "Define 'gravity'.",
+    "input": "",
+    "output": "Gravity is the force that attracts objects with mass toward each other.",
+    "category": "definition"
+  },
+  {
+    "instruction": "Provide an antonym for the word 'innocent'.",
+    "input": "",
+    "output": "An antonym of 'innocent' is 'guilty'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "Give the plural of 'person'.",
+    "input": "",
+    "output": "The plural form of 'person' is 'people'.",
+    "category": "plural"
+  },
+  {
+    "instruction": "Provide an antonym for the following word.",
+    "input": "accept",
+    "output": "An antonym of 'accept' is 'reject'.",
+    "category": "antonym"
+  },
+  {
+    "instruction": "Briefly summarize the text below.",
+    "input": "The restaurant changed its menu to include more vegetarian dishes. Customers responded positively and sales increased by twenty percent.",
+    "output": "Adding vegetarian dishes to the menu raised the restaurant's sales by twenty percent.",
+    "category": "summary"
+  },
+  {
+    "instruction": "Make this sentence more formal.",
+    "input": "Send the stuff by Friday.",
+    "output": "Please send the materials by Friday.",
+    "category": "formal_rewrite"
+  },
+  {
+    "instruction": "Maya has 32 stickers and buys 7 more. How many stickers does Maya have now?",
+    "input": "",
+    "output": "Maya has 39 stickers now.",
+    "category": "arithmetic"
+  },
+  {
+    "instruction": "What is the past tense of 'drink'?",
+    "input": "",
+    "output": "The past tense of 'drink' is 'drank'.",
+    "category": "past_tense"
+  },
+  {
+    "instruction": "Translate the following sentence into French.",
+    "input": "See you soon.",
+    "output": "À bientôt.",
+    "category": "translation"
+  },
+  {
+    "instruction": "Rephrase the text so it sounds professional.",
+    "input": "Hey, can you send me the file?",
+    "output": "Could you please send me the file?",
+    "category": "formal_rewrite"
+  },
+  {
+    "instruction": "Rewrite the statement as a question.",
+    "input": "The movie was good.",
+    "output": "Was the movie good?",
+    "category": "make_question"
+  }
+]
